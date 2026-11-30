@@ -1,0 +1,1080 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>NeuroSense Therapeutics Ltd. (Nasdaq: NRSN) | Investor Relations Concept</title>
+<meta name="description" content="An independent design concept for the NeuroSense (Nasdaq: NRSN) investor relations page. Not affiliated with NeuroSense Therapeutics Ltd.; the official IR site is https://neurosense.investorroom.com/.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Urbanist:wght@400;500;600;700&amp;family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+<style>
+/* mc:tokens */
+:root{
+  /* palette.mjs --brand "#0497f7,#02c16e" --strategy full-palette --neutral-hue 254  (full-palette)
+     accent   #0497f7 oklch(0.66 0.176 247.8)
+     accent-2 #02c16e oklch(0.712 0.177 154.7)
+     measured: white on --accent-ink 7.10:1, --accent-ink on --paper 6.90:1, --text-mid on --tint 5.66:1 */
+  --H: 247.8; --Hn: 254;
+  --accent:        oklch(0.66 0.176 247.8); /* bright: fills on light stock; text only on dark where --check proves >= 4.5; real */
+  --accent-lo:     oklch(0.66 0.176 247.8 / 0.14);
+  --accent-lt:     oklch(0.86 0.072 247.8); /* bright accent ON dark surfaces */
+  --accent-ink:    oklch(0.46 0.123 247.8); /* TEXT, links, primary-button background */
+  --accent-ink-d:  oklch(0.40 0.107 247.8); /* hover */
+  --accent-2:      oklch(0.712 0.177 154.7); /* real */
+  --accent-2-lt:   oklch(0.86 0.142 154.7);
+  --accent-2-ink:  oklch(0.46 0.114 154.7);
+  --ink:           oklch(0.26 0.010 254); /* headings */
+  --deep:          oklch(0.25 0.067 247.8); /* permanently dark band */
+  --deep-2:        oklch(0.18 0.048 247.8); /* gravest band / footer */
+  --paper:         oklch(0.99 0.004 254);
+  --card:          oklch(0.996 0.001 254);
+  --tint:          oklch(0.965 0.017 247.8); /* .sec-tint band, concept note, card interiors */
+  --tint-2:        oklch(0.91 0.035 247.8); /* borders, ghost outlines, the darker of two light bands */
+  --text:          oklch(0.31 0.009 254);
+  --text-mid:      oklch(0.49 0.011 254);
+  --line:          oklch(0.30 0.010 254 / 0.13);
+  --line-d:        oklch(0.98 0.009 247.8 / 0.14);
+  /* surface-slot defaults (foundation surface block); retune in surface.css */
+  --sheet-edge:    oklch(0.40 0.107 247.8 / 0.26);
+  --blind:         oklch(1.00 0.000 0 / 0.5);
+  --blind-k:       oklch(1.00 0.000 0 / 0.85);
+  --sheet-neg:     oklch(0.98 0.009 247.8 / 0.05);
+  --serif:         'Crimson Pro', Georgia, serif;
+  --sans:          'Urbanist', system-ui, sans-serif;
+  --mono:          'Fragment Mono', ui-monospace, monospace;
+  --wrap: 1140px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* mc:substrate 9576b9be1505 */
+/* mediaconsole substrate: inlined by scripts/scaffold.mjs, identical on every page. Never edit or retype it;
+   override in page/layer.css or page/surface.css (both load after it). Band: all. Hue-parametric: colours are
+   tokens or oklch(... var(--Hn)). Integrity: opaque nav, content visible without JS, print and forced-colors safe. */
+:where(:root){--wrap:1140px;--ease:cubic-bezier(0.22, 1, 0.36, 1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;scroll-padding-top:88px}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none} img,svg{display:block;max-width:100%} button{font:inherit;cursor:pointer}
+::selection{background:var(--accent-lt);color:var(--deep)}
+:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:2px}
+.sec-dark :focus-visible,.snapshot :focus-visible,footer :focus-visible{outline-color:var(--accent-lt)}
+.wrap{width:min(var(--wrap),100% - 44px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--deep);color:#fff;padding:10px 16px;border-radius:6px;font-size:.85rem;transition:top .2s var(--ease)}
+.skip-link:focus{top:12px}
+.concept-note{background:var(--tint);color:var(--accent-ink-d);font-size:.78rem;text-align:center;padding:8px 16px;position:relative;z-index:101}
+.concept-note a{color:inherit;font-weight:600;text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em;color:var(--ink)}
+h1{font-size:clamp(2.35rem,5.3vw,4rem)} h2{font-size:clamp(1.7rem,3.4vw,2.5rem)} h3{font-size:clamp(1.15rem,2vw,1.4rem)}
+p{max-width:68ch}
+.eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);display:inline-flex;align-items:center;gap:9px;margin-bottom:16px}
+.eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.lead{font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.55;color:var(--text-mid)}
+/* four house buttons: primary + ghost on light stock, primary-light + ghost-light on dark stock.
+   Text on dark uses --accent-lt, never --accent (D16: --accent may be a mid-L real brand colour; it is a fill). */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:11px 22px;border-radius:8px;font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.02em;border:1.5px solid transparent;background:transparent;transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.btn:hover{transform:translateY(-1px)} .btn .arw{font-family:var(--mono);transition:transform .2s var(--ease)} .btn:hover .arw{transform:translateX(3px)}
+.btn-primary{background:var(--accent-ink);color:#fff} .btn-primary:hover{background:var(--accent-ink-d)}
+.btn-ghost{border-color:var(--tint-2);color:var(--accent-ink)} .btn-ghost:hover{background:var(--tint);border-color:var(--accent-ink)}
+.btn-primary-light{background:var(--accent-lt);color:var(--deep)} .btn-primary-light:hover{background:var(--tint)}
+.btn-ghost-light{border-color:oklch(0.98 0.01 var(--Hn)/.4);color:#fff} .btn-ghost-light:hover{background:oklch(0.98 0.01 var(--Hn)/.1)}
+/* nav: opaque by rule (no translucency, no blur); markup is emitted by scaffold.mjs from page.json */
+.site-nav{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);transition:box-shadow .3s var(--ease)}
+.site-nav.scrolled{box-shadow:0 6px 24px oklch(0.3 0.02 var(--Hn)/.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav-brand{display:flex;align-items:center;gap:12px;min-height:44px;min-width:0}
+.nav-logo{display:flex;align-items:center;flex:none}
+.nav-logo img{height:26px;width:auto}
+.nav-name{font-family:var(--serif);font-size:1.2rem;line-height:1.1;color:var(--ink)}
+.nav-tick{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:var(--text-mid);border:1px solid var(--line);border-radius:5px;padding:4px 8px}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a:not(.btn){font-size:.86rem;font-weight:500;color:var(--text-mid);transition:color .2s var(--ease)}
+.nav-links a:not(.btn):hover{color:var(--accent-ink)}
+.nav-links a.active{color:var(--ink);text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+.nav-burger{display:none;flex-direction:column;gap:5px;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:none}
+.nav-burger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* bands: FLAT FILLS, the floor only; page/surface.css must override them (verify FAILs flat pages) */
+main{display:block;overflow-x:clip}   /* a translated reveal or wide motif can never widen the page */
+main>section{padding:clamp(56px,8vw,104px) 0}
+.sec-white{background:var(--paper)} .sec-tint{background:var(--tint)}
+.sec-dark{background:var(--deep);color:oklch(0.9 0.008 var(--Hn))}
+.sec-dark h1,.sec-dark h2,.sec-dark h3{color:#fff} .sec-dark .eyebrow{color:var(--accent-lt)} .sec-dark .eyebrow::before{background:var(--accent)}
+.sec-dark .lead{color:oklch(0.86 0.01 var(--Hn))}
+.sec-head{max-width:660px;margin-bottom:clamp(36px,5vw,56px)} .sec-head p{margin-top:14px}
+/* data sits on its own plate: table.fin cells are transparent, never paint a band behind figures */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table.fin{width:100%;border-collapse:collapse;min-width:540px;font-size:.92rem}
+table.fin caption{text-align:left;font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-mid);padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+table.fin th,table.fin td{text-align:left;padding:14px 20px;border-bottom:1px solid var(--line)}
+table.fin tbody tr:last-child td{border-bottom:none}
+table.fin td.num{font-family:var(--mono);text-align:right;color:var(--ink);font-weight:500}
+table.fin thead th{font-weight:700;color:var(--ink);background:var(--card)}
+footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 28px}
+.fls{padding:32px 0 0;font-size:.78rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn));max-width:98ch} .fls b{color:oklch(0.85 0.01 var(--Hn))}
+.fls a{color:inherit;text-decoration:underline} .fls+.fls{padding-top:14px}
+.market-note{padding-top:18px;margin-top:18px;border-top:1px solid var(--line-d);font-size:.72rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn))}
+/* reveal: hidden only once motion.js has set html.js, so no-JS and JS failure show everything.
+   Direction variants set --reveal-from (components/motion-extra.css); stagger with style="--d:.08s". */
+.reveal{transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal:not(.in){opacity:0;transform:var(--reveal-from,translateY(20px))}
+/* motif pause: motion.js toggles .paused on #hero-motif off-screen, in a hidden tab, or via [data-motif-toggle] */
+.paused,.paused::before,.paused::after,.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+@media (max-width:900px){
+  .nav-burger{display:flex}
+  .nav-links{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:2px;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 22px 20px;opacity:0;transform:translateY(-10px);visibility:hidden;pointer-events:none;transition:opacity .28s var(--ease),transform .28s var(--ease),visibility .28s;box-shadow:0 16px 30px oklch(0.3 0.02 var(--Hn)/.08)}
+  .nav-links.open{opacity:1;transform:none;visibility:visible;pointer-events:auto}
+  .nav-links li{width:100%} .nav-links a:not(.btn){display:block;padding:12px 0} .nav-links .btn{margin-top:10px;display:inline-flex}
+}
+@media (max-width:768px){ .footer-links a,.contact-col a{min-height:44px;display:flex;align-items:center} }   /* 44px tap targets; (0,1,1) so layer.css can restyle */
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{transition:none} .js .reveal:not(.in){opacity:1;transform:none}
+  .btn:hover{transform:none} [class*="motif"]{animation:none!important} [data-motif-toggle]{display:none}
+}
+/* print (D12): decoration off, every reveal shown, dark bands re-inked dark-on-white (backgrounds may not print).
+   A custom dark band must carry .sec-dark so this, its focus ring and its heading colour all apply. */
+@media print{
+  *,*::before,*::after{background-image:none!important;box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
+  .site-nav{position:static} .nav-burger,.skip-link,[data-motif-toggle]{display:none!important}
+  .js .reveal:not(.in){opacity:1!important;transform:none!important}
+  .sec-dark,.sec-dark *,.hero,.hero *,.snapshot,.snapshot *,footer,footer *{background-color:transparent!important;color:#111!important;border-color:#bbb!important}
+  .sec-white,.sec-tint,.sec-dark,footer{background-color:#fff!important;border-top:1px solid #bbb}
+  .btn{background:transparent!important;color:#111!important;border-color:#111!important}
+  .table-scroll{overflow:visible;background:#fff!important}
+  main>section{padding:28px 0}
+}
+/* forced colors: the UA repaints every band to Canvas, so bands get a system seam instead */
+@media (forced-colors:active){
+  .sec-white,.sec-tint,.sec-dark,footer{background-image:none;border-top:1px solid CanvasText}
+  .btn{border-color:ButtonText}
+  .nav-burger span{forced-color-adjust:none;background:CanvasText}
+  .table-scroll{border-color:CanvasText}
+}
+/* mc:nav (computed: the listing chip stops fitting beside logo + burger) */
+@media (max-width:342px){.nav-tick{display:none}}
+/* mc:layer */
+/* NeuroSense visible layer. Archetype: prospectus, set as the published paper. Numbered sections 01-08 in
+   Fragment Mono, Figure plates with mono provenance lines, Crimson Pro display. Full-palette on the real
+   two-ribbon mark: blue (H 248) carries structure, links and the hero field; green (H 155) marks results.
+   Every band has a mass side: a split photo, a navy or green field, or a full-bleed company duotone plate. */
+:root{
+  --edge: max(22px, calc(50vw - 570px));          /* aligns a half's text to the 1140 wrap */
+  --on-deep: oklch(0.985 0.006 247.8);
+  --on-deep-mid: oklch(0.84 0.030 247.8);
+  --deep-card: oklch(0.29 0.070 247.8);
+  --g-ink: var(--accent-2-ink);
+}
+body{font-size:17px;line-height:1.62}
+h1,h2,h3{font-weight:500;letter-spacing:-.015em}
+h1{font-size:clamp(2.5rem,4.9vw,4.25rem);line-height:1}
+h1 em{font-style:italic;font-weight:400;color:var(--accent-ink)}
+h2{font-size:clamp(1.95rem,3.7vw,3.05rem);line-height:1.04}
+h3{font-family:var(--sans);font-weight:650;font-size:1.06rem;letter-spacing:0;line-height:1.3}
+.lead{font-family:var(--serif);font-size:clamp(1.14rem,1.7vw,1.36rem);line-height:1.5;color:var(--text)}
+dd,.num,time,b{font-variant-numeric:lining-nums tabular-nums}
+.btn,.arw,.nav-links a,time{white-space:nowrap}
+.nav-logo img{height:30px}
+
+/* ---------- shared prospectus marks ---------- */
+.secno{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-mid);display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.secno span{display:inline-grid;place-items:center;min-width:34px;height:26px;padding:0 6px;border-radius:4px;background:var(--accent-ink);color:#fff;letter-spacing:.04em}
+.sec-dark .secno{color:var(--on-deep-mid)} .sec-dark .secno span{background:var(--accent);color:var(--deep-2)}
+.eyebrow .sep{color:var(--text-mid)}
+.src{display:inline-flex;align-items:center;margin-top:8px;font-family:var(--mono);font-size:.62rem;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent-lo);padding:4px 8px;border-radius:4px;white-space:nowrap;vertical-align:middle;transition:background .2s var(--ease)}
+.src:hover{background:var(--tint-2)}
+.lead .src,p .src{margin-left:6px;margin-top:0}
+.sec-dark .src{color:var(--on-deep);background:oklch(1 0 0 / .10)} .sec-dark .src:hover{background:oklch(1 0 0 / .18)}
+.cite{font-family:var(--mono);font-size:.62rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-mid);display:block;margin-top:4px}
+.cite a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
+.note,.tbl-note{font-size:.86rem;color:var(--text-mid);margin-top:18px;max-width:90ch}
+.tbl-note a,figcaption a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
+.fig-k{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-mid);margin-bottom:16px}
+.fig-k b{color:var(--accent-ink);font-weight:400}
+.sec-dark .fig-k{color:var(--on-deep-mid)} .sec-dark .fig-k b{color:var(--accent-lt)}
+figcaption{font-family:var(--mono);font-size:.68rem;line-height:1.6;letter-spacing:.02em;color:var(--text-mid);margin-top:14px;max-width:96ch}
+figcaption b{font-weight:400;color:var(--accent-ink)}
+.sec-dark figcaption{color:var(--on-deep-mid)} .sec-dark figcaption a{color:var(--accent-lt)}
+.head-split{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+.head-split .lead{max-width:56ch}
+#mechanism .head-split{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)}
+#mechanism .head-split .lead{max-width:62ch}
+.mono-i{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;flex:none;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;background:var(--tint);color:var(--accent-ink);border:1px solid var(--tint-2)}
+.mono-i.big{width:96px;height:96px;font-size:1.3rem;background:var(--accent-ink);color:#fff;border:0}
+
+/* ---------- full-bleed company duotone plates that open a band ---------- */
+.band{padding-top:0!important}
+.plate{position:relative;margin:0 0 clamp(40px,5vw,60px)}
+.plate img{width:100%;height:clamp(150px,19vw,250px);object-fit:cover}
+.plate figcaption{position:absolute;right:var(--edge);bottom:12px;margin:0;padding:5px 10px;border-radius:4px;background:oklch(0.18 0.048 247.8 / .78);color:var(--on-deep);font-size:.62rem}
+#evidence .plate img{height:clamp(170px,23vw,300px)}
+
+/* ---------- hero: paper text half | navy braid field ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);padding:0!important;min-height:min(88vh,800px)}
+.hero-text{display:flex;align-items:center;padding:clamp(52px,7vw,96px) clamp(28px,4vw,56px) clamp(44px,5vw,72px) var(--edge)}
+.hero-in{max-width:640px}
+.hero h1{margin-bottom:20px}
+.hero .lead{max-width:54ch}
+.proof{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(28px,4vw,40px);border-top:2px solid var(--ink)}
+.proof li{padding:16px 14px 0 0;display:flex;flex-direction:column}
+.proof li+li{padding-left:14px;border-left:1px solid var(--line)}
+.proof b{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,2.05vw,1.85rem);line-height:1;color:var(--g-ink)}
+.proof span{font-size:.8rem;line-height:1.4;color:var(--text-mid);margin-top:8px}
+.proof .src{align-self:flex-start;margin-top:auto;padding-top:4px}
+.proof li>span{margin-bottom:10px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-field{position:relative;margin:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,5vw,64px) clamp(20px,3vw,44px) 28px;color:var(--on-deep)}
+.braid{width:100%;max-width:600px;margin-inline:auto;overflow:visible}
+.braid .strand{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.braid .s-blue{stroke:var(--accent)} .braid .s-green{stroke:var(--accent-2)}
+.braid .pulse{fill:none;stroke-width:3;stroke-linecap:round;stroke:oklch(1 0 0 / .85);stroke-dasharray:2 34}
+.motif-flow{animation:motif-flow 3.2s linear infinite}
+@keyframes motif-flow{to{stroke-dashoffset:-72}}
+.braid .node{fill:var(--deep);stroke:#fff;stroke-width:3}
+.braid .node-end{fill:var(--accent-2);stroke:#fff}
+.braid .halo{fill:none;stroke:var(--accent-2);stroke-width:2;opacity:.55}
+.braid .halo-2{stroke-dasharray:3 7;opacity:.4}
+.motif-node{animation:motif-node 3.6s ease-in-out infinite;animation-delay:var(--nd,0s)}
+@keyframes motif-node{0%,100%{opacity:1}50%{opacity:.55}}
+.braid text{font-family:var(--sans);font-size:23px;font-weight:600;fill:var(--on-deep)}
+.braid .t-end{fill:var(--accent-2-lt);font-size:27px}
+.braid .tick{stroke:oklch(1 0 0 / .32);stroke-width:1.5;stroke-dasharray:3 5}
+.braid .b-legend line{stroke-width:9;stroke-linecap:round}
+.braid .b-legend text{font-family:var(--mono);font-size:20px;font-weight:400;fill:var(--on-deep-mid)}
+.braid .b-axis{font-family:var(--mono);font-size:19px;font-weight:400;fill:var(--on-deep-mid);letter-spacing:.06em}
+.hero-field figcaption{color:var(--on-deep-mid);text-align:center;margin:14px auto 0;max-width:52ch}
+.motif-btn{position:absolute;top:16px;right:16px;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid oklch(1 0 0 / .3);background:oklch(0.18 0.048 247.8 / .5);color:var(--on-deep);font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;display:inline-flex;align-items:center;gap:8px}
+.motif-btn:hover{background:oklch(1 0 0 / .1)}
+.motif-btn[aria-pressed="true"] span{letter-spacing:-.1em}
+
+/* ---------- split bands (company, patients, investors) ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0!important}
+.half{min-width:0;display:flex;align-items:center}
+.half-in{padding:clamp(56px,7vw,100px) var(--edge) clamp(56px,7vw,96px) clamp(32px,5vw,72px);width:100%}
+.flip>.photo{order:2}
+.flip .half-in,.inv .field .half-in{padding-left:var(--edge);padding-right:clamp(32px,5vw,72px)}
+.half.photo{position:relative;margin:0;min-height:420px}
+.half.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.half.photo figcaption{position:absolute;left:16px;right:16px;bottom:12px;margin:0;padding:6px 10px;border-radius:4px;background:oklch(0.18 0.048 247.8 / .78);color:var(--on-deep);font-size:.62rem;max-width:none;width:max-content;max-width:calc(100% - 32px)}
+.half-in h2{margin-bottom:18px}
+.half-in>p+p{margin-top:14px}
+.founder{display:grid;grid-template-columns:88px minmax(0,1fr);gap:18px;align-items:center;margin:20px 0 0}
+.founder img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid var(--tint-2)}
+.founder figcaption{margin:0;font-family:var(--mono);font-size:.66rem;color:var(--text-mid)}
+.founder figcaption span{display:block;font-family:var(--sans);font-size:1rem;letter-spacing:0;color:var(--text);margin-bottom:6px;line-height:1.55}
+.facts{margin-top:28px;border-top:2px solid var(--ink)}
+.facts div{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-mid);padding-top:3px}
+.facts dd{color:var(--ink);font-weight:500}
+.facts .src{margin-left:6px;margin-top:0}
+
+/* ---------- 02 mechanism: Figure 3 ---------- */
+.mech{margin:0}
+.braid-div{width:100%;height:auto;display:block;margin-bottom:-6px}
+.braid-div path{fill:none;stroke-width:5;stroke-linecap:round}
+.braid-div .s-blue{stroke:var(--accent)} .braid-div .s-green{stroke:var(--accent-2)}
+.braid-div circle{fill:var(--paper);stroke:var(--accent-ink);stroke-width:3}
+.braid-div .c-end{fill:var(--accent-2);stroke:var(--deep)}
+.path-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.path-grid li{background:var(--card);border:1px solid var(--tint-2);border-top:4px solid var(--accent);border-radius:0 0 10px 10px;padding:22px 20px 24px}
+.path-grid li.end{border-top-color:var(--accent-2);background:var(--deep);color:var(--on-deep-mid)}
+.path-grid li.end h3{color:#fff}
+.pn{font-family:var(--mono);font-size:.72rem;color:var(--accent-ink);display:block;margin-bottom:10px}
+.path-grid li.end .pn{color:var(--accent-2-lt)}
+.path-grid h3{margin-bottom:8px;font-size:1.12rem}
+.path-grid p{font-size:.92rem;line-height:1.55}
+
+/* ---------- 03 evidence (dark) ---------- */
+.ev-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px}
+.fig{margin:0;background:var(--deep-card);border:1px solid oklch(1 0 0 / .10);border-radius:10px;padding:24px 24px 20px}
+.arms{display:grid;gap:12px;margin-top:6px}
+.arm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px;align-items:stretch}
+.arm-n{grid-column:1/-1;font-family:var(--sans);font-weight:600;color:#fff;font-size:.95rem}
+.arm-n em{font-style:normal;font-family:var(--mono);font-size:.72rem;color:var(--on-deep-mid);margin-left:6px}
+.seg{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:4px;font-size:.8rem;font-weight:600}
+.seg.g{background:var(--accent-2);color:var(--deep-2)}
+.seg.p{background:oklch(0.62 0.03 254);color:var(--deep-2)}
+.seg.ole{background:repeating-linear-gradient(135deg,var(--accent-2) 0 10px,var(--accent-2-lt) 10px 20px)}
+.axis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;font-family:var(--mono);font-size:.66rem;color:var(--on-deep-mid);border-top:1px solid oklch(1 0 0 / .25);padding-top:6px}
+.fig-surv svg{width:100%;height:auto}
+.fig-surv .grid line{stroke:oklch(1 0 0 / .14);stroke-width:1.5}
+.fig-surv .grid text{font-family:var(--mono);font-size:25px;fill:var(--on-deep-mid)}
+.bar-g{fill:var(--accent-2)} .bar-p{fill:oklch(0.62 0.03 254)}
+.bar-l{font-family:var(--sans);font-size:27px;font-weight:700;fill:var(--deep-2)}
+.bar-v{font-family:var(--serif);font-size:33px;font-weight:600;fill:#fff}
+.bracket{fill:none;stroke:var(--accent-2-lt);stroke-width:2.5}
+.br-t{font-family:var(--mono);font-size:25px;fill:var(--accent-2-lt)}
+.results{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(32px,4vw,48px);border-top:2px solid var(--accent-2)}
+.results li{padding:22px 22px 4px 0;display:flex;flex-direction:column}
+.results li+li{padding-left:22px;border-left:1px solid oklch(1 0 0 / .14)}
+.results{grid-template-columns:minmax(0,1.45fr) repeat(3,minmax(0,1fr))}
+.results b{font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,2.6vw,2.4rem);line-height:1;color:var(--accent-2-lt)}
+.results .lead-result b{font-size:clamp(2.8rem,5.2vw,4.6rem);font-weight:500;letter-spacing:-.02em}
+.results .lead-result h3{font-size:1.25rem}
+.results h3{margin:12px 0 6px}
+.results p{font-size:.9rem;line-height:1.55;color:var(--on-deep-mid)}
+.results .src{align-self:flex-start;margin-top:auto}
+.results p{margin-bottom:12px}
+
+/* ---------- 04 path to patients ---------- */
+.rail-tl{list-style:none;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative;margin-bottom:clamp(36px,5vw,56px)}
+.rail-tl::before{content:'';position:absolute;left:0;right:0;top:9px;height:3px;background:linear-gradient(to right,var(--accent-2) 0 57%,var(--tint-2) 57% 100%)}
+.rail-tl li{position:relative;padding:32px 12px 0 0}
+.rail-tl li::before{content:'';position:absolute;top:0;left:0;width:21px;height:21px;border-radius:50%;background:var(--paper);border:3px solid var(--accent-ink);box-sizing:border-box}
+.rail-tl li.done::before{background:var(--accent-2);border-color:var(--accent-2-ink)}
+.rail-tl time{font-family:var(--mono);font-size:.74rem;letter-spacing:.04em;color:var(--accent-ink);display:block;margin-bottom:6px}
+.rail-tl li.done time{color:var(--g-ink)}
+.rail-tl p{font-size:.88rem;line-height:1.45;color:var(--ink)}
+.route-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);gap:18px}
+.route{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px 24px;display:flex;flex-direction:column}
+.route-ca{background:var(--accent-ink-d);border-color:var(--accent-ink-d);color:oklch(0.95 0.02 247.8)}
+.route-ca h3{color:#fff} .route-ca .route-k{color:oklch(0.92 0.045 247.8)}
+.route-ca .src{background:oklch(0.18 0.048 247.8 / .35);color:#fff}
+.route-k{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:10px}
+.route h3{font-family:var(--serif);font-weight:500;font-size:1.45rem;line-height:1.15;margin-bottom:12px}
+.route>p:not(.route-k):not(.srcs){font-size:.93rem;line-height:1.58}
+.srcs{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.srcs .src{margin:0}
+.pipe{margin:clamp(40px,5vw,60px) 0 0;background:var(--tint);border-radius:10px;padding:26px 26px 22px}
+.pipe-foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-top:14px}
+.pipe-foot figcaption{margin:0}
+.ad-ph{position:relative;border-radius:8px;overflow:hidden}
+.ad-ph img{width:100%;height:150px;object-fit:cover}
+.ad-ph span{position:absolute;right:8px;bottom:8px;font-family:var(--mono);font-size:.6rem;padding:4px 8px;border-radius:4px;background:oklch(0.18 0.048 247.8 / .78);color:var(--on-deep)}
+.pipe-h,.pipe-r{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);align-items:center}
+.pipe-h{grid-template-columns:minmax(0,200px) repeat(5,minmax(0,1fr));font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-mid);padding-bottom:8px;border-bottom:1px solid var(--tint-2)}
+.pipe-r{padding:14px 0;border-bottom:1px solid var(--tint-2)}
+.pipe-r:last-child{border-bottom:0}
+.cand{font-size:.95rem;color:var(--text-mid)} .cand b{color:var(--ink);font-weight:700;margin-right:6px}
+.track{position:relative;display:block;min-height:44px;background:repeating-linear-gradient(to right,transparent 0 calc(20% - 1px),var(--tint-2) calc(20% - 1px) 20%)}
+.track .bar{position:absolute;left:0;top:6px;height:32px;width:calc(var(--to) * 20%);border-radius:0 18px 18px 0}
+.bar.g{background:linear-gradient(to right,var(--accent-2-lt),var(--accent-2))}
+.bar.b{background:linear-gradient(to right,var(--accent-lt),var(--accent))}
+.bar.n{background:linear-gradient(to right,var(--tint-2),oklch(0.78 0.06 247.8))}
+.track em{position:relative;display:block;font-style:normal;font-size:.8rem;font-weight:600;color:var(--deep-2);padding:12px 12px 0;line-height:1.3}
+
+/* ---------- 05 patients ---------- */
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:26px;border-top:2px solid var(--ink)}
+.figs div{padding:16px 16px 14px 0;border-bottom:1px solid var(--tint-2)}
+.figs div:nth-child(even){padding-left:16px;border-left:1px solid var(--tint-2)}
+.figs dt{font-family:var(--serif);font-size:2rem;font-weight:600;line-height:1.05;color:var(--accent-ink)}
+.figs dd{font-size:.88rem;line-height:1.45;color:var(--text);margin-top:4px}
+
+/* ---------- 06 validation (dark) ---------- */
+.val-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,64px);align-items:start}
+.val-main h2{margin-bottom:28px}
+.jama{background:var(--deep-card);border:1px solid oklch(1 0 0 / .12);border-top:4px solid var(--accent-2);border-radius:0 0 10px 10px;padding:24px 26px}
+.j-k{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-lt);margin-bottom:8px}
+.jama h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;margin-bottom:10px}
+.jama p{color:var(--on-deep-mid);font-size:.95rem}
+.badges{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.badges li{border:1px solid oklch(1 0 0 / .18);border-radius:10px;padding:16px 18px}
+.badges b{display:block;font-family:var(--mono);font-weight:400;font-size:1rem;color:var(--accent-2-lt);letter-spacing:.08em}
+.badges span{font-size:.88rem;color:var(--on-deep);line-height:1.35;display:block;margin-top:4px}
+.ip{margin:26px 0 0}
+.ip-l{list-style:none;display:grid;gap:8px}
+.ip-l li{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr) minmax(0,70px);gap:14px;align-items:center;font-size:.9rem;color:var(--on-deep)}
+.ip-l i{display:block;height:3px;border-radius:2px;background:linear-gradient(to right,var(--accent) 0,var(--accent-2) 100%);width:var(--w)}
+.ip-l em{font-style:normal;font-family:var(--mono);font-size:.78rem;color:var(--accent-2-lt);text-align:right}
+.val-side{display:grid;gap:22px}
+.mesh{width:100%;max-width:340px;height:auto;margin:-8px 0 0 -40px;position:relative;z-index:0}
+.val-main{position:relative;z-index:1}
+.sab{background:var(--deep-card);border:1px solid oklch(1 0 0 / .12);border-radius:10px;padding:22px 22px 18px}
+.sab ul{list-style:none;display:grid;gap:12px;margin-top:6px}
+.sab li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 12px;align-items:center;color:var(--on-deep);font-size:.92rem;line-height:1.3}
+.sab li .mono-i{grid-row:span 2;background:oklch(1 0 0 / .08);border-color:oklch(1 0 0 / .2);color:var(--accent-lt)}
+.sab li em{font-style:normal;font-size:.8rem;color:var(--on-deep-mid)}
+.sab .cite{color:var(--on-deep-mid);margin-top:14px}
+
+/* ---------- 07 leadership and capital ---------- */
+.cap-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);margin-bottom:clamp(32px,4vw,48px)}
+.people{display:grid;gap:16px;align-content:start}
+.person{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center}
+.person img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--tint-2)}
+.person h3{font-family:var(--serif);font-weight:500;font-size:1.4rem}
+.role{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);margin:2px 0 4px}
+.pipe-note{background:var(--tint);border-top:4px solid var(--accent-2);border-radius:0 0 10px 10px;padding:18px 20px;font-size:.93rem}
+.pipe-note b{color:var(--ink)}
+.cap-figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cap-figs .cf.field{grid-column:1/-1}
+.cap-figs{grid-template-rows:auto 1fr;align-content:stretch}
+.cap-figs .cf:not(.field) b{font-size:2.6rem}
+.cap-figs .cf.field b{font-size:3rem}
+.cf{border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;background:var(--card)}
+.cf b{font-family:var(--serif);font-weight:600;font-size:2.1rem;line-height:1;color:var(--accent-ink)}
+.cf span{font-size:.86rem;line-height:1.45;margin:8px 0 10px}
+.cf .src{margin-top:auto;align-self:flex-start}
+.cf.field{background:var(--accent-ink-d);border-color:var(--accent-ink-d);color:oklch(0.95 0.02 247.8)}
+.cf.field b{color:#fff} .cf.field .src{background:oklch(0.18 0.048 247.8 / .35);color:#fff}
+.opex{margin:0;background:var(--tint);border-radius:10px;padding:16px 18px 18px}
+.ox-k{font-family:var(--mono);font-size:.7rem;letter-spacing:.04em;color:var(--text-mid);margin-bottom:10px}
+.ox-r{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:12px;align-items:center}
+.ox-r+.ox-r{margin-top:8px}
+.ox-b{display:flex;align-items:center;height:36px;width:var(--w);padding:0 12px;border-radius:3px;font-family:var(--mono);font-size:.8rem;color:var(--deep-2)}
+.ox-p{background:oklch(0.80 0.03 254)} .ox-g{background:var(--accent-2)}
+.ox-r b{font-family:var(--serif);font-weight:600;font-size:1.3rem;color:var(--ink);text-align:right}
+.table-scroll{margin-top:8px}
+table.fin th[scope=row]{font-weight:500;color:var(--ink)}
+.table-scroll{max-width:900px}
+table.fin{table-layout:fixed}
+table.fin th:nth-child(1){width:36%} table.fin th:nth-child(2){width:18%} table.fin th:nth-child(3){width:28%} table.fin th:nth-child(4){width:18%}
+table.fin th.num{text-align:right}
+.fin-wrap{display:grid;grid-template-columns:minmax(0,900px) minmax(0,1fr);gap:24px;align-items:stretch}
+.fin-ph{margin:0;position:relative;border-radius:10px;overflow:hidden;min-height:200px}
+.fin-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fin-ph figcaption{position:absolute;left:8px;right:8px;bottom:8px;margin:0;font-size:.6rem;padding:4px 8px;border-radius:4px;background:oklch(0.18 0.048 247.8 / .78);color:var(--on-deep)}
+table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px;font-family:var(--mono);font-size:.78rem}
+
+/* ---------- 08 news ---------- */
+.news-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:start}
+.news-side h2{margin-bottom:14px}
+.news-side p{color:var(--text-mid);margin-bottom:22px}
+.braid-mini{width:200px;height:auto;margin-top:26px}
+.news-ph{margin:30px 0 0}
+.news-ph img{width:100%;height:420px;object-fit:cover;object-position:44% 50%;border-radius:10px}
+.braid-mini path{fill:none;stroke-width:6;stroke-linecap:round}
+.braid-mini .s-blue{stroke:var(--accent)} .braid-mini .s-green{stroke:var(--accent-2)}
+.news-list{list-style:none;border-top:2px solid var(--ink);background:var(--card);border-radius:0 0 10px 10px}
+.news-item{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:4px 24px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-item time{font-family:var(--mono);font-size:.74rem;color:var(--text-mid);padding-top:3px}
+.news-link{color:var(--ink);font-weight:500;line-height:1.4;transition:color .2s var(--ease)}
+.news-link:hover{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- investor band: green field | actions ---------- */
+.inv .field{background:var(--accent-2);color:var(--deep-2)}
+.inv .field h2{color:var(--deep-2)}
+.inv .field .secno{color:var(--deep)} .inv .field .secno span{background:var(--deep);color:#fff}
+.inv .field p{color:var(--deep-2);margin-bottom:24px}
+.btn-deep{background:var(--deep);color:#fff} .btn-deep:hover{background:var(--deep-2)}
+.inv .field :focus-visible{outline-color:var(--deep)}
+.braid-mini.on-field{margin-top:36px;width:240px}
+.on-field path{stroke:oklch(0.25 0.067 247.8 / .55);stroke-width:5}
+.on-field path+path{stroke:oklch(1 0 0 / .7)}
+.on-field .motif-dash{stroke-dasharray:14 8;animation:motif-mini 6s linear infinite}
+@keyframes motif-mini{to{stroke-dashoffset:-88}}
+.actions{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.actions a{display:flex;flex-direction:column;gap:6px;height:100%;padding:22px 20px;min-height:150px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent-ink);border-radius:0 0 10px 10px;transition:transform .2s var(--ease),border-color .2s var(--ease)}
+.actions li:first-child a{border-top-color:var(--accent-2)}
+.actions a:hover{transform:translateY(-2px);border-color:var(--accent-ink)}
+.actions b{font-family:var(--serif);font-weight:600;font-size:1.3rem;color:var(--accent-ink)}
+.actions span{font-size:.88rem;color:var(--text-mid)}
+.hq{margin-top:22px;font-size:.86rem;color:var(--text-mid)} .hq b{color:var(--ink);margin-right:6px}
+
+/* ---------- footer ---------- */
+.foot-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-bottom:26px;border-bottom:1px solid var(--line-d)}
+.foot-logo{height:40px;width:auto}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 24px;max-width:none}
+.footer-links a{font-size:.86rem;color:oklch(0.9 0.01 254);text-decoration:underline;text-underline-offset:4px;text-decoration-color:oklch(1 0 0 / .3)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .proof{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){padding-left:0;border-left:0}
+  .proof li:nth-child(n+3){border-top:1px solid var(--line);margin-top:12px}
+  .results{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .results .lead-result{grid-column:1/-1;border-bottom:1px solid oklch(1 0 0 / .14);padding-bottom:16px;margin-bottom:6px}
+  .results li:nth-child(2){padding-left:0;border-left:0}
+  .route-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)} .route-ca{grid-column:1/-1}
+}
+@media (max-width:900px){
+  .hero,.split,.head-split,.ev-grid,.val-grid,.cap-grid,.news-grid,.fin-wrap{grid-template-columns:minmax(0,1fr)}
+  .hero-text{padding:44px 22px 40px}
+  .hero-field{padding:56px 14px 24px}
+  .half-in,.flip .half-in,.inv .field .half-in{padding:48px 22px}
+  .flip>.photo{order:0}
+  .half.photo{min-height:0;aspect-ratio:16/10}
+  .path-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .braid-div{display:none}
+  .rail-tl{grid-template-columns:minmax(0,1fr);gap:0;padding-left:34px}
+  .rail-tl::before{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(to bottom,var(--accent-2) 0 57%,var(--tint-2) 57% 100%)}
+  .rail-tl li{padding:0 0 18px}
+  .rail-tl li::before{left:-34px;top:2px}
+  .val-side{grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);align-items:start}
+  .mesh{margin:0 auto}
+  .plate figcaption{right:12px}
+}
+@media (max-width:640px){
+  .proof,.results,.path-grid,.route-grid,.cap-figs,.badges,.figs{grid-template-columns:minmax(0,1fr)}
+  .proof li,.proof li+li,.results li,.results li+li{padding:14px 0 0;border-left:0}
+  .proof li+li,.results li+li{border-top:1px solid var(--line);margin-top:12px}
+  .results li+li{border-top-color:oklch(1 0 0 / .14)}
+  .figs div:nth-child(even){padding-left:0;border-left:0}
+  .facts div,.news-item{grid-template-columns:minmax(0,1fr)}
+  .val-side{grid-template-columns:minmax(0,1fr)} .mesh{max-width:220px;margin:0 auto}
+  .pipe{padding:20px 14px}
+  .pipe-h{display:none}
+  .pipe-foot,.actions,.fin-wrap{grid-template-columns:minmax(0,1fr)}
+  .actions a{min-height:0}
+  .fin-ph{min-height:180px}
+  .news-ph img{height:220px}
+  .founder{grid-template-columns:64px minmax(0,1fr)} .founder img{width:64px;height:64px}
+  .pipe-r{grid-template-columns:minmax(0,1fr);gap:8px}
+  .ip-l li{grid-template-columns:minmax(0,100px) minmax(0,1fr) minmax(0,64px);gap:10px}
+  .fig{padding:18px 14px}
+  .plate img{height:130px}
+  .plate figcaption{position:static;margin:0;border-radius:0;background:var(--deep-2);padding:6px 22px}
+  .half.photo figcaption{position:static;width:auto;max-width:none;margin:0;border-radius:0;background:var(--deep-2)}
+  .half.photo{aspect-ratio:auto;display:flex;flex-direction:column}
+  .half.photo img{position:static;aspect-ratio:16/10;height:auto}
+  .motif-btn{top:10px;right:10px}
+}
+/* mc:surface */
+/* Surface system: the figure plate. The page is set as the published paper, so every stock is ruled like the
+   graph paper under a journal figure: a fine 24px grid with a heavier 120px major line.
+   Polarity flip: printed blue-ink ruling on white stock, BLIND WHITE ruling on tint stock, negative ruling on the
+   navy bands, where the two strands of the mark glow as a blue and a green bloom (the braid's two drugs).
+   Light stock: trim hairlines first (11px in, text >= 22px in), then the translucent head wash, then the ruling
+   LAST so the darkest composite is the bare stock. Tables and cards sit on their own opaque plates. */
+:root{
+  --rule:      oklch(0.46 0.123 247.8 / 0.040);   /* printed minor rule on white */
+  --rule-k:    oklch(0.46 0.123 247.8 / 0.075);   /* printed major rule */
+  --blind:     oklch(1 0 0 / 0.55);
+  --blind-k:   oklch(1 0 0 / 0.9);
+  --neg:       oklch(0.98 0.01 247.8 / 0.045);
+  --neg-k:     oklch(0.98 0.01 247.8 / 0.085);
+}
+.sec-white{background-color:var(--paper);
+  background-image:linear-gradient(var(--sheet-edge),var(--sheet-edge)),
+                   linear-gradient(var(--sheet-edge),var(--sheet-edge)),
+                   linear-gradient(to bottom,oklch(0.965 0.017 247.8 / .92) 0,oklch(0.965 0.017 247.8 / 0) 260px),
+                   repeating-linear-gradient(to right,transparent 0 119px,var(--rule-k) 119px 120px),
+                   repeating-linear-gradient(to right,transparent 0 23px,var(--rule) 23px 24px),
+                   repeating-linear-gradient(to bottom,transparent 0 23px,var(--rule) 23px 24px);
+  background-size:1px 100%,1px 100%,100% 100%,100% 100%,100% 100%,100% 100%;
+  background-position:11px 0,calc(100% - 11px) 0,0 0,0 0,0 0,0 0;
+  background-repeat:no-repeat,no-repeat,no-repeat,repeat,repeat,repeat}
+.sec-tint{background-color:var(--tint);
+  background-image:repeating-linear-gradient(to right,transparent 0 119px,var(--blind-k) 119px 120px),
+                   repeating-linear-gradient(to right,transparent 0 23px,var(--blind) 23px 24px),
+                   repeating-linear-gradient(to bottom,transparent 0 23px,var(--blind) 23px 24px);
+  background-repeat:repeat}
+.sec-dark{background-color:var(--deep);
+  background-image:radial-gradient(42% 55% at 12% 30%,oklch(0.66 0.176 247.8 / .22),oklch(0.66 0.176 247.8 / 0) 70%),
+                   radial-gradient(38% 50% at 92% 78%,oklch(0.712 0.177 154.7 / .14),oklch(0.712 0.177 154.7 / 0) 70%),
+                   repeating-linear-gradient(to right,transparent 0 119px,var(--neg-k) 119px 120px),
+                   repeating-linear-gradient(to right,transparent 0 23px,var(--neg) 23px 24px),
+                   repeating-linear-gradient(to bottom,transparent 0 23px,var(--neg) 23px 24px);
+  background-repeat:no-repeat,no-repeat,repeat,repeat,repeat}
+/* the hero braid field: navy, a strand bloom where the braid resolves into TDP-43, negative ruling */
+.hero-field{background-color:var(--deep)}
+.hero-field{background-image:radial-gradient(46% 40% at 86% 50%,oklch(0.712 0.177 154.7 / .20),oklch(0.712 0.177 154.7 / 0) 72%),
+                   radial-gradient(60% 55% at 18% 48%,oklch(0.66 0.176 247.8 / .26),oklch(0.66 0.176 247.8 / 0) 72%),
+                   repeating-linear-gradient(to right,transparent 0 23px,var(--neg) 23px 24px),
+                   repeating-linear-gradient(to bottom,transparent 0 23px,var(--neg) 23px 24px),
+                   linear-gradient(160deg,var(--deep) 0,var(--deep-2) 100%)}
+/* the green investor field: a sheen and one braid-crossing ring echo */
+.inv .field{background-color:var(--accent-2);
+  background-image:radial-gradient(circle at 100% 100%,transparent 0 150px,oklch(0.25 0.067 247.8 / .14) 150px 152px,transparent 152px 210px,oklch(1 0 0 / .30) 210px 212px,transparent 212px),
+                   linear-gradient(150deg,oklch(1 0 0 / .16) 0,oklch(1 0 0 / 0) 55%)}
+/* blue fields on cards: a faint top sheen */
+.route-ca,.cf.field{background-image:linear-gradient(160deg,oklch(1 0 0 / .06) 0,oklch(1 0 0 / 0) 60%)}
+.table-scroll,.news-list,.path-grid li,.route,.cf{background-color:var(--card)}
+.route-ca,.cf.field{background-color:var(--accent-ink-d)}
+.path-grid li.end{background-color:var(--deep)}
+@media print{ .sec-white,.sec-tint,.sec-dark,.hero-field,.inv .field,.route-ca,.cf.field{background-image:none} }
+@media (forced-colors:active){ .hero-field,.inv .field,.route-ca,.cf.field{border:1px solid CanvasText} }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept-note">Independent design concept. Not affiliated with NeuroSense Therapeutics Ltd. Official investor relations: <a href="https://neurosense.investorroom.com/" target="_blank" rel="noopener">neurosense.investorroom.com</a></div>
+
+<header class="site-nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="#hero"><span class="nav-logo"><img src="img/logo.png" alt="NeuroSense" width="431" height="113"></span><span class="nav-tick">Nasdaq: NRSN</span></a>
+    <nav aria-label="Primary">
+      <button class="nav-burger" id="nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#company">Company</a></li>
+        <li><a href="#mechanism">PrimeC</a></li>
+        <li><a href="#evidence">Evidence</a></li>
+        <li><a href="#path">Path</a></li>
+        <li><a href="#validation">Validation</a></li>
+        <li><a href="#capital">Capital</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001875091&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings</a></li>
+        <li><a class="btn btn-primary" href="https://neurosense.investorroom.com/image/NeuroSense_Corporate_Deck_July_2026.pdf?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=nav" target="_blank" rel="noopener">Presentation <span class="arw" aria-hidden="true">-&gt;</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section id="hero" class="hero" aria-labelledby="hero-h">
+  <div class="hero-text sec-white">
+    <div class="hero-in">
+      <p class="eyebrow">Late-stage clinical biotechnology <span class="sep">/</span> Nasdaq: NRSN</p>
+      <h1 id="hero-h">PrimeC: a <em>Phase 3-ready</em> combination therapy for ALS</h1>
+      <p class="lead">In 2026, PrimeC became the first investigational treatment reported to significantly reduce TDP-43, the central pathological hallmark of ALS, in a randomized, placebo-controlled trial. The Phase 2b PARADIGM results are published in <i>JAMA Neurology</i>.</p>
+      <ul class="proof" aria-label="PARADIGM Phase 2b highlights">
+        <li><b>p=0.0421</b><span>TDP-43 primary endpoint met at Day 180</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 29, 2026</a></li>
+        <li><b>14.9 mo</b><span>median survival benefit, HR 0.35</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026080203/ea029884101ex99-1.htm" target="_blank" rel="noopener">6-K, Jul 22, 2026</a></li>
+        <li><b>32.8%</b><span>slower ALSFRS-R decline at 18 months, p=0.007</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 29, 2026</a></li>
+        <li><b>2042</b><span>composition patents in five countries</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026067577/ea029427501ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 11, 2026</a></li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://neurosense.investorroom.com/image/NeuroSense_Corporate_Deck_July_2026.pdf?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=hero" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">-&gt;</span></a>
+        <a class="btn btn-ghost" href="#evidence">See the PARADIGM results <span class="arw" aria-hidden="true">-&gt;</span></a>
+      </div>
+    </div>
+  </div>
+  <figure class="hero-field sec-dark">
+    <svg id="hero-motif" class="braid" viewBox="0 0 600 520" role="img" aria-labelledby="braid-t braid-d">
+      <title id="braid-t">Two strands, one tablet</title>
+      <desc id="braid-d">The two ribbons of the NeuroSense mark drawn as PrimeC's two components, ciprofloxacin and celecoxib, braided in a synchronized extended-release formulation and crossing at the four pathways the company targets: neuroinflammation, iron dysregulation, microRNA dysregulation and TDP-43.</desc>
+      <g class="b-legend" aria-hidden="true">
+        <line x1="24" y1="34" x2="58" y2="34" class="s-green"/><text x="68" y="41">ciprofloxacin</text>
+        <line x1="272" y1="34" x2="306" y2="34" class="s-blue"/><text x="316" y="41">celecoxib</text>
+      </g>
+      <path class="strand s-blue" d="M20 310.0 L26 293.0 L32 274.9 L38 256.3 L44 237.5 L50 218.9 L56 201.2 L62 184.6 L68 169.7 L74 156.7 L80 146.1 L86 138.0 L92 132.6 L98 130.2 L104 130.7 L110 134.1 L116 140.4 L122 149.4 L128 160.8 L134 174.5 L140 190.0 L146 207.0 L152 225.1 L158 243.7 L164 262.5 L170 281.1 L176 298.8 L182 315.4 L188 330.3 L194 343.3 L200 353.9 L206 362.0 L212 367.4 L218 369.8 L224 369.3 L230 365.9 L236 359.6 L242 350.6 L248 339.2 L254 325.5 L260 310.0 L266 293.0 L272 274.9 L278 256.3 L284 237.5 L290 218.9 L296 201.2 L302 184.6 L308 169.7 L314 156.7 L320 146.1 L326 138.0 L332 132.6 L338 130.2 L344 130.7 L350 134.1 L356 140.4 L362 149.4 L368 160.8 L374 174.5 L380 190.0 L386 207.0 L392 225.1 L398 243.7 L404 262.5 L410 281.1 L416 298.8 L422 315.4 L428 330.3 L434 343.3 L440 353.9 L446 362.0 L452 367.4 L458 369.8 L464 369.3 L470 365.9 L476 359.6 L482 350.6 L488 339.2 L494 325.5 L500 310.0 L506 293.0 L512 274.9 L518 256.3 L524 237.5 L530 218.9 L536 201.2 L542 184.6 L548 169.7 L554 156.7 L560 146.1 L566 138.0 L572 132.6 L578 130.2"/>
+      <path class="strand s-green" d="M20 190.0 L26 207.0 L32 225.1 L38 243.7 L44 262.5 L50 281.1 L56 298.8 L62 315.4 L68 330.3 L74 343.3 L80 353.9 L86 362.0 L92 367.4 L98 369.8 L104 369.3 L110 365.9 L116 359.6 L122 350.6 L128 339.2 L134 325.5 L140 310.0 L146 293.0 L152 274.9 L158 256.3 L164 237.5 L170 218.9 L176 201.2 L182 184.6 L188 169.7 L194 156.7 L200 146.1 L206 138.0 L212 132.6 L218 130.2 L224 130.7 L230 134.1 L236 140.4 L242 149.4 L248 160.8 L254 174.5 L260 190.0 L266 207.0 L272 225.1 L278 243.7 L284 262.5 L290 281.1 L296 298.8 L302 315.4 L308 330.3 L314 343.3 L320 353.9 L326 362.0 L332 367.4 L338 369.8 L344 369.3 L350 365.9 L356 359.6 L362 350.6 L368 339.2 L374 325.5 L380 310.0 L386 293.0 L392 274.9 L398 256.3 L404 237.5 L410 218.9 L416 201.2 L422 184.6 L428 169.7 L434 156.7 L440 146.1 L446 138.0 L452 132.6 L458 130.2 L464 130.7 L470 134.1 L476 140.4 L482 149.4 L488 160.8 L494 174.5 L500 190.0 L506 207.0 L512 225.1 L518 243.7 L524 262.5 L530 281.1 L536 298.8 L542 315.4 L548 330.3 L554 343.3 L560 353.9 L566 362.0 L572 367.4 L578 369.8"/>
+      <path class="pulse s-blue motif-flow" d="M20 310.0 L26 293.0 L32 274.9 L38 256.3 L44 237.5 L50 218.9 L56 201.2 L62 184.6 L68 169.7 L74 156.7 L80 146.1 L86 138.0 L92 132.6 L98 130.2 L104 130.7 L110 134.1 L116 140.4 L122 149.4 L128 160.8 L134 174.5 L140 190.0 L146 207.0 L152 225.1 L158 243.7 L164 262.5 L170 281.1 L176 298.8 L182 315.4 L188 330.3 L194 343.3 L200 353.9 L206 362.0 L212 367.4 L218 369.8 L224 369.3 L230 365.9 L236 359.6 L242 350.6 L248 339.2 L254 325.5 L260 310.0 L266 293.0 L272 274.9 L278 256.3 L284 237.5 L290 218.9 L296 201.2 L302 184.6 L308 169.7 L314 156.7 L320 146.1 L326 138.0 L332 132.6 L338 130.2 L344 130.7 L350 134.1 L356 140.4 L362 149.4 L368 160.8 L374 174.5 L380 190.0 L386 207.0 L392 225.1 L398 243.7 L404 262.5 L410 281.1 L416 298.8 L422 315.4 L428 330.3 L434 343.3 L440 353.9 L446 362.0 L452 367.4 L458 369.8 L464 369.3 L470 365.9 L476 359.6 L482 350.6 L488 339.2 L494 325.5 L500 310.0 L506 293.0 L512 274.9 L518 256.3 L524 237.5 L530 218.9 L536 201.2 L542 184.6 L548 169.7 L554 156.7 L560 146.1 L566 138.0 L572 132.6 L578 130.2"/>
+      <path class="pulse s-green motif-flow" d="M20 190.0 L26 207.0 L32 225.1 L38 243.7 L44 262.5 L50 281.1 L56 298.8 L62 315.4 L68 330.3 L74 343.3 L80 353.9 L86 362.0 L92 367.4 L98 369.8 L104 369.3 L110 365.9 L116 359.6 L122 350.6 L128 339.2 L134 325.5 L140 310.0 L146 293.0 L152 274.9 L158 256.3 L164 237.5 L170 218.9 L176 201.2 L182 184.6 L188 169.7 L194 156.7 L200 146.1 L206 138.0 L212 132.6 L218 130.2 L224 130.7 L230 134.1 L236 140.4 L242 149.4 L248 160.8 L254 174.5 L260 190.0 L266 207.0 L272 225.1 L278 243.7 L284 262.5 L290 281.1 L296 298.8 L302 315.4 L308 330.3 L314 343.3 L320 353.9 L326 362.0 L332 367.4 L338 369.8 L344 369.3 L350 365.9 L356 359.6 L362 350.6 L368 339.2 L374 325.5 L380 310.0 L386 293.0 L392 274.9 L398 256.3 L404 237.5 L410 218.9 L416 201.2 L422 184.6 L428 169.7 L434 156.7 L440 146.1 L446 138.0 L452 132.6 L458 130.2 L464 130.7 L470 134.1 L476 140.4 L482 149.4 L488 160.8 L494 174.5 L500 190.0 L506 207.0 L512 225.1 L518 243.7 L524 262.5 L530 281.1 L536 298.8 L542 315.4 L548 330.3 L554 343.3 L560 353.9 L566 362.0 L572 367.4 L578 369.8"/>
+      <g class="nodes" aria-hidden="true">
+        <circle class="node motif-node" cx="160" cy="250" r="13" style="--nd:0s"/>
+        <circle class="node motif-node" cx="280" cy="250" r="13" style="--nd:.6s"/>
+        <circle class="node motif-node" cx="400" cy="250" r="13" style="--nd:1.2s"/>
+        <circle class="halo" cx="520" cy="250" r="30"/><circle class="halo halo-2" cx="520" cy="250" r="44"/>
+        <circle class="node node-end motif-node" cx="520" cy="250" r="17" style="--nd:1.8s"/>
+        <text x="160" y="104" text-anchor="middle">Neuroinflammation</text>
+        <line class="tick" x1="160" y1="114" x2="160" y2="232"/>
+        <text x="280" y="420" text-anchor="middle">Iron dysregulation</text>
+        <line class="tick" x1="280" y1="268" x2="280" y2="398"/>
+        <text x="400" y="104" text-anchor="middle">miRNA dysregulation</text>
+        <line class="tick" x1="400" y1="114" x2="400" y2="232"/>
+        <text x="520" y="420" text-anchor="middle" class="t-end">TDP-43</text>
+        <line class="tick" x1="520" y1="272" x2="520" y2="398"/>
+      </g>
+      <text class="b-axis" x="300" y="488" text-anchor="middle" aria-hidden="true">one tablet, synchronized extended release</text>
+    </svg>
+    <button class="motif-btn" type="button" data-motif-toggle aria-label="Pause the braid animation"><span aria-hidden="true">II</span> Pause</button>
+    <figcaption>Strand colours follow the NeuroSense mark. A diagram of the company's stated mechanism (deck, July 2026), not a pharmacokinetic curve.</figcaption>
+  </figure>
+</section>
+
+<section id="company" class="split sec-white" aria-labelledby="co-h">
+  <figure class="half photo">
+    <img src="img/synapse.jpg" width="1600" height="817" loading="lazy" alt="Rendering of a synapse between two neurons, from the NeuroSense home page">
+    <figcaption>Synapse rendering. Image from the NeuroSense home page, neurosense-tx.com.</figcaption>
+  </figure>
+  <div class="half"><div class="half-in">
+    <p class="secno"><span>01</span> The company</p>
+    <h2 id="co-h">One combination, built for a disease with many drivers</h2>
+    <p>NeuroSense Therapeutics is a late-stage clinical biotechnology company developing disease-modifying treatments for neurodegenerative diseases. Its lead candidate, PrimeC, is a fixed-dose oral combination of two approved drugs, ciprofloxacin and celecoxib, in a synchronized extended-release formulation designed to deliver both agents in a coordinated manner.</p>
+    <figure class="founder"><img src="img/shay-rishoni.png" width="250" height="250" loading="lazy" alt="Shay Rishoni"><figcaption><span>NeuroSense was founded in 2017 by Alon Ben-Noon after a chance encounter with Shay Rishoni, a person living with ALS who had served as CEO of an ALS non-profit. The meeting led Ben-Noon to team up with scientists to develop a drug for ALS.</span> Photo and story from neurosense-tx.com.</figcaption></figure>
+    <dl class="facts">
+      <div><dt>Orphan drug designation</dt><dd>FDA and EMA, PrimeC for ALS <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/ea0283072-20f_neurosense.htm" target="_blank" rel="noopener">20-F, Mar 31, 2026</a></dd></div>
+      <div><dt>Phase 3</dt><dd>FDA clearance to initiate PARAGON, Nov 2025 <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036972/ea028429401ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 31, 2026</a></dd></div>
+      <div><dt>First marketing application</dt><dd>Health Canada NDS, filing targeted March 2027 <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea031048001ex99-1.htm" target="_blank" rel="noopener">6-K, Nov 2, 2026</a></dd></div>
+    </dl>
+  </div></div>
+</section>
+
+<section id="mechanism" class="sec-tint band" aria-labelledby="mech-h">
+  <figure class="plate">
+    <img src="img/lab-strip.jpg" width="1920" height="295" loading="lazy" alt="A NeuroSense researcher at a microscope, blue duotone">
+    <figcaption>Research and development. Company image, neurosense-tx.com.</figcaption>
+  </figure>
+  <div class="wrap">
+    <div class="head-split">
+      <div>
+        <p class="secno"><span>02</span> How PrimeC works</p>
+        <h2 id="mech-h">Four pathways, one synchronized tablet</h2>
+      </div>
+      <p class="lead">ALS is driven by several processes at once. PrimeC's extended-release formulation synchronizes the pharmacokinetic profiles of its two components so they act together, a key differentiator versus simple co-administration. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026040185/ea028516901ex99-1.htm" target="_blank" rel="noopener">6-K, Apr 6, 2026</a></p>
+    </div>
+    <figure class="mech">
+      <svg class="braid-div" viewBox="0 0 1140 80" aria-hidden="true" focusable="false">
+        <path class="s-blue" d="M0 66.0 L10 65.8 L20 65.4 L30 64.6 L40 63.5 L50 62.1 L60 60.5 L70 58.6 L80 56.5 L90 54.2 L100 51.7 L110 49.1 L120 46.4 L130 43.6 L140 40.7 L150 37.9 L160 35.0 L170 32.2 L180 29.6 L190 27.0 L200 24.6 L210 22.4 L220 20.4 L230 18.6 L240 17.1 L250 15.9 L260 15.0 L270 14.4 L280 14.0 L290 14.0 L300 14.4 L310 15.0 L320 15.9 L330 17.1 L340 18.6 L350 20.4 L360 22.4 L370 24.6 L380 27.0 L390 29.6 L400 32.2 L410 35.0 L420 37.9 L430 40.7 L440 43.6 L450 46.4 L460 49.1 L470 51.7 L480 54.2 L490 56.5 L500 58.6 L510 60.5 L520 62.1 L530 63.5 L540 64.6 L550 65.4 L560 65.8 L570 66.0 L580 65.8 L590 65.4 L600 64.6 L610 63.5 L620 62.1 L630 60.5 L640 58.6 L650 56.5 L660 54.2 L670 51.7 L680 49.1 L690 46.4 L700 43.6 L710 40.7 L720 37.9 L730 35.0 L740 32.2 L750 29.6 L760 27.0 L770 24.6 L780 22.4 L790 20.4 L800 18.6 L810 17.1 L820 15.9 L830 15.0 L840 14.4 L850 14.0 L860 14.0 L870 14.4 L880 15.0 L890 15.9 L900 17.1 L910 18.6 L920 20.4 L930 22.4 L940 24.6 L950 27.0 L960 29.6 L970 32.2 L980 35.0 L990 37.9 L1000 40.7 L1010 43.6 L1020 46.4 L1030 49.1 L1040 51.7 L1050 54.2 L1060 56.5 L1070 58.6 L1080 60.5 L1090 62.1 L1100 63.5 L1110 64.6 L1120 65.4 L1130 65.8 L1140 66.0"/>
+        <path class="s-green" d="M0 14.0 L10 14.2 L20 14.6 L30 15.4 L40 16.5 L50 17.9 L60 19.5 L70 21.4 L80 23.5 L90 25.8 L100 28.3 L110 30.9 L120 33.6 L130 36.4 L140 39.3 L150 42.1 L160 45.0 L170 47.8 L180 50.4 L190 53.0 L200 55.4 L210 57.6 L220 59.6 L230 61.4 L240 62.9 L250 64.1 L260 65.0 L270 65.6 L280 66.0 L290 66.0 L300 65.6 L310 65.0 L320 64.1 L330 62.9 L340 61.4 L350 59.6 L360 57.6 L370 55.4 L380 53.0 L390 50.4 L400 47.8 L410 45.0 L420 42.1 L430 39.3 L440 36.4 L450 33.6 L460 30.9 L470 28.3 L480 25.8 L490 23.5 L500 21.4 L510 19.5 L520 17.9 L530 16.5 L540 15.4 L550 14.6 L560 14.2 L570 14.0 L580 14.2 L590 14.6 L600 15.4 L610 16.5 L620 17.9 L630 19.5 L640 21.4 L650 23.5 L660 25.8 L670 28.3 L680 30.9 L690 33.6 L700 36.4 L710 39.3 L720 42.1 L730 45.0 L740 47.8 L750 50.4 L760 53.0 L770 55.4 L780 57.6 L790 59.6 L800 61.4 L810 62.9 L820 64.1 L830 65.0 L840 65.6 L850 66.0 L860 66.0 L870 65.6 L880 65.0 L890 64.1 L900 62.9 L910 61.4 L920 59.6 L930 57.6 L940 55.4 L950 53.0 L960 50.4 L970 47.8 L980 45.0 L990 42.1 L1000 39.3 L1010 36.4 L1020 33.6 L1030 30.9 L1040 28.3 L1050 25.8 L1060 23.5 L1070 21.4 L1080 19.5 L1090 17.9 L1100 16.5 L1110 15.4 L1120 14.6 L1130 14.2 L1140 14.0"/>
+        <circle cx="142.5" cy="40" r="9"/><circle cx="427.5" cy="40" r="9"/><circle cx="712.5" cy="40" r="9"/><circle class="c-end" cx="997.5" cy="40" r="12"/>
+      </svg>
+      <ol class="path-grid">
+        <li class="reveal" style="--d:.04s"><span class="pn">A</span><h3>Neuroinflammation</h3><p>A COX-2 inhibitor and anti-inflammatory drug. Neuroinflammation is a key driver of ALS progression, contributing to motor neuron death.</p></li>
+        <li class="reveal" style="--d:.12s"><span class="pn">B</span><h3>Iron dysregulation</h3><p>An iron chelator. Iron dysregulation promotes oxidative stress and inflammation, which lead to neuronal cell death.</p></li>
+        <li class="reveal" style="--d:.20s"><span class="pn">C</span><h3>miRNA dysregulation</h3><p>An enhancer of miRNA modulation. MicroRNAs, which regulate gene expression, are broadly dysregulated in ALS.</p></li>
+        <li class="reveal end" style="--d:.28s"><span class="pn">D</span><h3>TDP-43 pathology</h3><p>Cytoplasmic TDP-43 aggregation is the central pathological hallmark of ALS. By targeting A to C together, with autophagy impairment, PrimeC reduces cytoplasmic TDP-43 burden.</p></li>
+      </ol>
+      <figcaption><b>Figure 3.</b> PrimeC's mechanism as the company describes it. Pathway text from the corporate presentation, July 2026, slides 7 and 8. <a href="https://neurosense.investorroom.com/presentations?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=mechanism" target="_blank" rel="noopener">Presentations page</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="evidence" class="sec-dark band" aria-labelledby="ev-h">
+  <figure class="plate">
+    <img src="img/paradigm-strip.jpg" width="1920" height="375" loading="lazy" alt="People walking together, one in a wheelchair, from the NeuroSense PARADIGM page, blue duotone">
+    <figcaption>PARADIGM. Company image, neurosense-tx.com/paradigm.</figcaption>
+  </figure>
+  <div class="wrap">
+    <div class="head-split">
+      <div>
+        <p class="secno"><span>03</span> The evidence</p>
+        <h2 id="ev-h">PARADIGM Phase 2b: endpoint met, survival extended, published</h2>
+      </div>
+      <p class="lead">A randomized, double-blind, placebo-controlled trial in 68 people living with ALS, followed by an open-label extension. Results were published in <i>JAMA Neurology</i> on March 16, 2026. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 16, 2026</a></p>
+    </div>
+
+    <div class="ev-grid">
+      <figure class="fig fig-design">
+        <p class="fig-k"><b>Figure 1.</b> Trial design</p>
+        <div class="arms" role="img" aria-label="68 participants randomized 2 to 1: 45 to PrimeC and 23 to placebo for a 6-month double-blind period, then all participants on PrimeC for a 12-month open-label extension.">
+          <div class="arm"><span class="arm-n">PrimeC <em>n=45</em></span><span class="seg g db">PrimeC</span><span class="seg g ole">PrimeC, open-label</span></div>
+          <div class="arm"><span class="arm-n">Placebo <em>n=23</em></span><span class="seg p db">Placebo</span><span class="seg g ole">PrimeC, open-label</span></div>
+          <div class="axis"><span>Month 0</span><span>6</span><span>18</span></div>
+        </div>
+        <figcaption>Randomized 2:1, standard of care allowed and balanced between arms. Corporate presentation, July 2026, slide 10; 6-K, Feb 18, 2026.</figcaption>
+      </figure>
+
+      <figure class="fig fig-surv">
+        <p class="fig-k"><b>Figure 2.</b> Median overall survival in months, Kaplan-Meier estimate</p>
+        <svg viewBox="0 0 640 316" role="img" aria-labelledby="sv-t">
+          <title id="sv-t">Median survival 36.3 months for participants on PrimeC continuously, against 21.4 months for participants initially assigned to placebo: a 14.9-month difference.</title>
+          <g class="grid" aria-hidden="true">
+            <line x1="40" y1="30" x2="40" y2="270"/><line x1="182" y1="30" x2="182" y2="270"/><line x1="324" y1="30" x2="324" y2="270"/><line x1="466" y1="30" x2="466" y2="270"/><line x1="608" y1="30" x2="608" y2="270"/>
+            <text x="40" y="302" text-anchor="middle">0</text><text x="182" y="302" text-anchor="middle">10</text><text x="324" y="302" text-anchor="middle">20</text><text x="466" y="302" text-anchor="middle">30</text><text x="608" y="302" text-anchor="middle">40</text>
+          </g>
+          <rect class="bar-g" x="40" y="54" width="515.5" height="52" rx="3"/>
+          <text class="bar-l" x="54" y="91">PrimeC continuously</text>
+          <text class="bar-v" x="567" y="89">36.3</text>
+          <rect class="bar-p" x="40" y="150" width="303.9" height="52" rx="3"/>
+          <text class="bar-l" x="54" y="187">Placebo first</text>
+          <text class="bar-v" x="356" y="185">21.4</text>
+          <path class="bracket" d="M344 212 L344 228 L555 228 L555 112"/>
+          <text class="br-t" x="450" y="258" text-anchor="middle">+14.9 months</text>
+        </svg>
+        <figcaption>Survival from randomization; the placebo group crossed over to PrimeC in the open-label extension. Log-rank p=0.0218; HR 0.35 (95% CI 0.17 to 0.71), p=0.0037, a 65% reduction in risk of death. <a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026017698/ea027749501ex99-1_neuro.htm" target="_blank" rel="noopener">6-K, Feb 18, 2026</a></figcaption>
+      </figure>
+    </div>
+
+    <ul class="results">
+      <li class="reveal lead-result" style="--d:.04s"><b>p=0.0421</b><h3>Primary endpoint met</h3><p>Statistically significant reduction in TDP-43 against placebo at Day 180, sustained and deepened to Day 540 (p&lt;0.001). The first randomized, double-blind, placebo-controlled trial to show a treatment-associated reduction of TDP-43 in people living with ALS.</p><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 29, 2026</a></li>
+      <li class="reveal" style="--d:.12s"><b>36.5% / 32.8%</b><h3>Slower functional decline</h3><p>Slowing of ALSFRS-R decline at 12 months (p=0.008) and 18 months (p=0.007) for participants on PrimeC throughout, against those who started on placebo.</p><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 29, 2026</a></li>
+      <li class="reveal" style="--d:.20s"><b>64%</b><h3>Fewer ALS complications</h3><p>Relative reduction in risk of ALS-related complications, including respiratory failure, hospitalization or death, with early initiation of PrimeC (p=0.02).</p><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 16, 2026</a></li>
+      <li class="reveal" style="--d:.28s"><b>18 months</b><h3>Safety comparable to placebo</h3><p>Most treatment-related adverse events were mild to moderate and transient over 18 months of treatment.</p><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 16, 2026</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="path" class="sec-white band" aria-labelledby="path-h">
+  <figure class="plate">
+    <img src="img/als-strip.jpg" width="1920" height="295" loading="lazy" alt="Two people at sunset, one in a wheelchair, arms raised, from the NeuroSense ALS page, blue duotone">
+    <figcaption>ALS. Company image, neurosense-tx.com/als.</figcaption>
+  </figure>
+  <div class="wrap">
+    <div class="head-split">
+      <div>
+        <p class="secno"><span>04</span> Path to patients</p>
+        <h2 id="path-h">Canada first, the U.S. in parallel</h2>
+      </div>
+      <p class="lead">"Canada is our nearest path to patients," in the CEO's words, with the FDA-cleared Phase 3 program advancing in parallel. Dates ahead are company targets. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea031048001ex99-1.htm" target="_blank" rel="noopener">6-K, Nov 2, 2026</a></p>
+    </div>
+
+    <ol class="rail-tl" aria-label="Milestones">
+      <li class="done"><time>Nov 2025</time><p>FDA clears the PARAGON Phase 3 trial</p></li>
+      <li class="done"><time>Jun 2026</time><p>PARADIGM TDP-43 primary endpoint met</p></li>
+      <li class="done"><time>Aug 2026</time><p>Pre-NDS process with Health Canada completed</p></li>
+      <li class="done"><time>Oct 2026</time><p>U.S. supply collaboration signed</p></li>
+      <li><time>Q1 2027</time><p>Decision on non-dilutive grant for PARAGON expected</p></li>
+      <li><time>Mar 2027</time><p>Health Canada NDS filing targeted</p></li>
+      <li><time>H1 2027</time><p>First PrimeC supply revenue targeted</p></li>
+    </ol>
+
+    <div class="route-grid">
+      <article class="route route-ca reveal" style="--d:.04s">
+        <p class="route-k">Canada</p>
+        <h3>New Drug Submission, targeted March 2027</h3>
+        <p>Health Canada's pre-submission process is complete, with alignment on the content and structure of the filing. The package adds a new neurofilament light chain (NfL) analysis to the published PARADIGM results; Health Canada confirmed it had no concerns with the revised timing. It would be PrimeC's first marketing application in any jurisdiction, for about 4,000 Canadians living with ALS. Standard review is about 300 days after acceptance.</p>
+        <p class="srcs"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea031048001ex99-1.htm" target="_blank" rel="noopener">6-K, Nov 2, 2026</a><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026086007/ea030091501ex99-1.htm" target="_blank" rel="noopener">6-K, Aug 6, 2026</a></p>
+      </article>
+      <article class="route reveal" style="--d:.12s">
+        <p class="route-k">United States</p>
+        <h3>PARAGON Phase 3, cleared by the FDA</h3>
+        <p>As presented, PARAGON would randomize about 300 participants 2:1 for 48 weeks, with an adaptive design. The company is now working toward a capital-efficient path that includes a planned active-comparator study against edaravone and evaluation of a smaller, shorter pivotal design, and plans to discuss with the FDA whether existing data may support full or Accelerated Approval, subject to FDA alignment.</p>
+        <p class="srcs"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea030656401ex99-1.htm" target="_blank" rel="noopener">6-K, Sep 25, 2026</a></p>
+      </article>
+      <article class="route reveal" style="--d:.20s">
+        <p class="route-k">United States, access</p>
+        <h3>Revenue-generating supply, targeted H1 2027</h3>
+        <p>An agreement with an advisor to supply PrimeC to eligible patients through a licensed clinical treatment center in a U.S. state, under a pathway that may permit access to certain investigational therapies before marketing approval. The agreement follows sustained demand from patients and physicians; first revenues are subject to legal, regulatory and operational requirements.</p>
+        <p class="srcs"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026112379/ea0309668-6k_neurosense.htm" target="_blank" rel="noopener">6-K, Oct 26, 2026</a></p>
+      </article>
+    </div>
+
+    <figure class="pipe">
+      <p class="fig-k"><b>Figure 4.</b> Pipeline</p>
+      <div class="pipe-t" role="table" aria-label="Pipeline by stage">
+        <div class="pipe-h" role="row"><span role="columnheader">Candidate</span><span role="columnheader" class="stg">Preclinical</span><span role="columnheader" class="stg">Phase 1</span><span role="columnheader" class="stg">Phase 2</span><span role="columnheader" class="stg">Phase 3</span><span role="columnheader" class="stg">Filing</span></div>
+        <div class="pipe-r" role="row"><span role="cell" class="cand"><b>PrimeC</b> ALS</span><span role="cell" class="track"><i class="bar g" style="--to:4"></i><em>Phase 2b complete; Phase 3 cleared; NDS targeted Mar 2027</em></span></div>
+        <div class="pipe-r" role="row"><span role="cell" class="cand"><b>PrimeC</b> Alzheimer's</span><span role="cell" class="track"><i class="bar b" style="--to:3"></i><em>Phase 2 RoAD proof-of-concept, biomarker findings Jun 2026</em></span></div>
+        <div class="pipe-r" role="row"><span role="cell" class="cand"><b>StabiliC</b> Parkinson's</span><span role="cell" class="track"><i class="bar n" style="--to:1"></i><em>Preclinical</em></span></div>
+      </div>
+      <div class="pipe-foot">
+        <figcaption>Stages from the 20-F (Mar 31, 2026) and releases of Jun 25 and Nov 2, 2026. PrimeC is also covered for Alzheimer's use by a U.S. patent through 2043, and a U.S. application filed in October 2026 covers traumatic brain injury.</figcaption>
+        <div class="ad-ph"><img src="img/ad-strip.jpg" width="1920" height="295" loading="lazy" alt="An older couple outdoors, from the NeuroSense Alzheimer's page, blue duotone"><span>Alzheimer's program. Company image, neurosense-tx.com.</span></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section id="patients" class="split flip sec-tint" aria-labelledby="pt-h">
+  <figure class="half photo">
+    <img src="img/community-event-duo.jpg" width="1600" height="930" loading="lazy" alt="The NeuroSense team and families in matching shirts at a Friends4ALS community event">
+    <figcaption>NeuroSense in the community, Friends4ALS event. Company photograph, neurosense-tx.com, toned for this page.</figcaption>
+  </figure>
+  <div class="half"><div class="half-in">
+    <p class="secno"><span>05</span> People living with ALS</p>
+    <h2 id="pt-h">A fast disease with few options</h2>
+    <p>ALS destroys the motor neurons that control movement, speech and breathing. Riluzole and edaravone are the FDA-approved standard of care, providing modest disease management.</p>
+    <dl class="figs">
+      <div><dt>3 years</dt><dd>median survival in a rapidly progressing disease <span class="cite">ALS Association, via deck slide 5</span></dd></div>
+      <div><dt>30,000+</dt><dd>people living with ALS in the U.S. and Canada, about 5,000 new U.S. cases a year <span class="cite">third-party estimate, via deck slide 5</span></dd></div>
+      <div><dt>~4,000</dt><dd>Canadians living with ALS, about 1,000 diagnosed each year <span class="cite"><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea031048001ex99-1.htm" target="_blank" rel="noopener">6-K, Nov 2, 2026</a></span></dd></div>
+      <div><dt>2</dt><dd>FDA-approved standard-of-care options <span class="cite">deck slide 5</span></dd></div>
+    </dl>
+    <p class="note">U.S. and global figures are third-party estimates as cited in the company's corporate presentation, July 2026; the Canadian figure is from the Nov 2 release.</p>
+  </div></div>
+</section>
+
+<section id="validation" class="sec-dark val" aria-labelledby="val-h">
+  <div class="wrap val-grid">
+    <div class="val-main">
+      <p class="secno"><span>06</span> Validation</p>
+      <h2 id="val-h">Peer-reviewed, designated, protected</h2>
+      <article class="jama">
+        <p class="j-k">Publication</p>
+        <h3><i>JAMA Neurology</i>, March 2026</h3>
+        <p>PARADIGM Phase 2b results, authored by an international group of ALS investigators including Merit Cudkowicz (Mass General Brigham and Harvard Medical School) and Jeremy Shefner (Barrow Neurological Institute), with investigators from Tel-Aviv Sourasky, Torino, IRCCS Maugeri, London Health Sciences and UMC Utrecht. Mass General Brigham and Barrow issued a joint announcement on publication day.</p>
+        <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 16, 2026</a>
+      </article>
+      <ul class="badges">
+        <li><b>FDA</b><span>Orphan drug designation, ALS</span></li>
+        <li><b>EMA</b><span>Orphan drug designation, ALS</span></li>
+        <li><b>FDA</b><span>Clearance to start Phase 3 PARAGON</span></li>
+      </ul>
+      <figure class="ip">
+        <p class="fig-k"><b>Patents.</b> PrimeC composition, granted</p>
+        <ol class="ip-l">
+          <li><span>United States</span><i style="--w:100%"></i><em>2042</em></li>
+          <li><span>Australia</span><i style="--w:100%"></i><em>2042</em></li>
+          <li><span>Brazil</span><i style="--w:100%"></i><em>Oct 2042</em></li>
+          <li><span>Japan</span><i style="--w:100%"></i><em>2042</em></li>
+          <li><span>South Korea</span><i style="--w:100%"></i><em>2042</em></li>
+        </ol>
+        <figcaption>U.S. 12,097,185; Australia 2022370513; Brazil BR 112024007727-6; Japan 7857044; Korea 10-2969898. 6-Ks of Apr 6, Jun 9 and Jun 11, 2026.</figcaption>
+      </figure>
+    </div>
+    <aside class="val-side">
+      <div class="sab">
+        <p class="j-k">Scientific Advisory Board</p>
+        <ul>
+          <li><span class="mono-i" aria-hidden="true">JS</span><b>Prof. Jeremy Shefner (Chair)</b><em>Barrow Neurological Institute</em></li>
+          <li><span class="mono-i" aria-hidden="true">MC</span><b>Prof. Merit Cudkowicz</b><em>Mass General Brigham; Harvard Medical School</em></li>
+          <li><span class="mono-i" aria-hidden="true">OH</span><b>Prof. Orla Hardiman</b><em>Trinity College Dublin</em></li>
+          <li><span class="mono-i" aria-hidden="true">JA</span><b>Prof. Jinsy Andrews</b><em>NYU Langone Health</em></li>
+          <li><span class="mono-i" aria-hidden="true">JR</span><b>Prof. Jeffrey Rosenfeld</b><em>Loma Linda University</em></li>
+          <li><span class="mono-i" aria-hidden="true">SA</span><b>Dr. Steven E. Arnold</b><em>Harvard Medical School</em></li>
+        </ul>
+        <p class="cite">Corporate presentation, July 2026, slide 29.</p>
+      </div>
+      <img class="mesh" src="img/synapse-mesh.png" width="495" height="664" loading="lazy" alt="Line drawing of two neurons meeting at a synapse, from the NeuroSense investor site">
+    </aside>
+  </div>
+</section>
+
+<section id="capital" class="sec-white band" aria-labelledby="cap-h">
+  <figure class="plate">
+    <img src="img/team-strip.jpg" width="1920" height="295" loading="lazy" alt="Members of the NeuroSense team, blue duotone">
+    <figcaption>The NeuroSense team. Company image, neurosense-tx.com/team.</figcaption>
+  </figure>
+  <div class="wrap">
+    <div class="head-split">
+      <div>
+        <p class="secno"><span>07</span> Leadership and capital</p>
+        <h2 id="cap-h">Insiders invested, spending down, new capital in</h2>
+      </div>
+      <p class="lead">NeuroSense is pre-revenue. It reports semi-annually as a foreign private issuer; figures below are labelled by period end and link to the filing. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm" target="_blank" rel="noopener">6-K, Sep 25, 2026</a></p>
+    </div>
+    <div class="cap-grid">
+      <div class="people">
+        <article class="person">
+          <img src="img/ceo-alon-ben-noon.png" width="250" height="250" loading="lazy" alt="Alon Ben-Noon, Co-Founder and Chief Executive Officer">
+          <div><h3>Alon Ben-Noon</h3><p class="role">Co-Founder and Chief Executive Officer</p><p>Founded NeuroSense in 2017.</p></div>
+        </article>
+        <article class="person">
+          <span class="mono-i big" aria-hidden="true">OE</span>
+          <div><h3>Or Eisenberg</h3><p class="role">Chief Financial Officer</p></div>
+        </article>
+        <p class="pipe-note"><b>April 2026:</b> an insider-led private placement of $600,000. The CEO, the CFO and a significant existing investor each committed $200,000, at $0.80 per share, 6.7% above the prior close (pre-split). <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026048513/ea028810301ex99-1.htm" target="_blank" rel="noopener">6-K, Apr 28, 2026</a></p>
+        <figure class="opex" aria-label="Operating expenses: 4.7 million dollars in the first half of 2025, 3.4 million dollars in the first half of 2026.">
+          <p class="ox-k">Operating expenses, six months to Jun 30</p>
+          <div class="ox-r"><span class="ox-b ox-p" style="--w:100%">H1 2025</span><b>$4.7M</b></div>
+          <div class="ox-r"><span class="ox-b ox-g" style="--w:72.3%">H1 2026</span><b>$3.4M</b></div>
+        </figure>
+      </div>
+      <div class="cap-figs">
+        <div class="cf field reveal" style="--d:.04s"><b>$2.96M</b><span>gross proceeds raised through the company's at-the-market program since November 25, 2026</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/ea0313830-6k_neurosense.htm" target="_blank" rel="noopener">6-K, Nov 30, 2026</a></div>
+        <div class="cf reveal" style="--d:.12s"><b>$3.4M</b><span>operating expenses, six months to Jun 30, 2026, against $4.7M a year earlier</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea030656401ex99-1.htm" target="_blank" rel="noopener">6-K, Sep 25, 2026</a></div>
+        <div class="cf reveal" style="--d:.20s"><b>2,493,195</b><span>ordinary shares outstanding, Nov 16, 2026, after the 1-for-20 split</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026121806/ea0312752-6k_neurosense.htm" target="_blank" rel="noopener">6-K proxy, Nov 18, 2026</a></div>
+      </div>
+    </div>
+    <div class="fin-wrap">
+    <div class="table-scroll">
+      <table class="fin">
+        <caption>Net loss and cash, USD (pre-revenue)</caption>
+        <thead><tr><th scope="col">Period</th><th scope="col" class="num">Net loss</th><th scope="col" class="num">Cash and equivalents, period end</th><th scope="col">Source</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Six months to Jun 30, 2026</th><td class="num">$3.6M</td><td class="num">$0.23M</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm" target="_blank" rel="noopener">6-K</a></td></tr>
+          <tr><th scope="row">Six months to Jun 30, 2025</th><td class="num">$4.7M</td><td class="num">n/a</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm" target="_blank" rel="noopener">6-K</a></td></tr>
+          <tr><th scope="row">Year to Dec 31, 2025</th><td class="num">$11.1M</td><td class="num">$0.17M</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/0001213900-26-036970-index.htm" target="_blank" rel="noopener">20-F</a></td></tr>
+          <tr><th scope="row">Year to Dec 31, 2024</th><td class="num">$10.2M</td><td class="num">$3.4M</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/0001213900-26-036970-index.htm" target="_blank" rel="noopener">20-F</a></td></tr>
+          <tr><th scope="row">Year to Dec 31, 2023</th><td class="num">$10.1M</td><td class="num">$2.6M</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/0001213900-26-036970-index.htm" target="_blank" rel="noopener">20-F</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+      <figure class="fin-ph"><img src="img/neuron-strip.jpg" width="1920" height="295" loading="lazy" alt="Rendering of neurons with glowing synapses, blue duotone" style="object-position:30% 50%"><figcaption>Neurons. Company image, neurosense-tx.com.</figcaption></figure>
+    </div>
+    <p class="tbl-note">Net loss shown as a positive amount. The year-end cash figures precede the November 2026 at-the-market proceeds above. Full statements, the auditor's report and the going-concern discussion are in the <a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/ea0283072-20f_neurosense.htm" target="_blank" rel="noopener">Form 20-F for 2025</a> and the <a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm" target="_blank" rel="noopener">interim 6-K</a>.</p>
+  </div>
+</section>
+
+<section id="news" class="sec-tint band" aria-labelledby="news-h">
+  <figure class="plate">
+    <img src="img/community-strip.jpg" width="1920" height="295" loading="lazy" alt="NeuroSense team members outdoors, blue duotone">
+    <figcaption>Community. Company image, neurosense-tx.com/community.</figcaption>
+  </figure>
+  <div class="wrap news-grid">
+    <div class="news-side">
+      <p class="secno"><span>08</span> News</p>
+      <h2 id="news-h">Recent releases</h2>
+      <p>Releases as furnished to the SEC on Form 6-K, newest first. The full archive is on the company's investor site.</p>
+      <a class="btn btn-ghost" href="https://neurosense.investorroom.com/news?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=news" target="_blank" rel="noopener">All news releases <span class="arw" aria-hidden="true">-&gt;</span></a>
+      <figure class="news-ph"><img src="img/news-strip.jpg" width="1920" height="295" loading="lazy" alt="Rendering of a neuron and its dendrites, blue duotone"><figcaption>Neuron rendering. Company image, neurosense-tx.com news page.</figcaption></figure>
+      <svg class="braid-mini" viewBox="0 0 240 80" aria-hidden="true" focusable="false"><path class="s-blue" d="M0 66.0 L4 65.4 L8 63.8 L12 61.0 L16 57.4 L20 53.0 L24 48.0 L28 42.7 L32 37.3 L36 32.0 L40 27.0 L44 22.6 L48 19.0 L52 16.2 L56 14.6 L60 14.0 L64 14.6 L68 16.2 L72 19.0 L76 22.6 L80 27.0 L84 32.0 L88 37.3 L92 42.7 L96 48.0 L100 53.0 L104 57.4 L108 61.0 L112 63.8 L116 65.4 L120 66.0 L124 65.4 L128 63.8 L132 61.0 L136 57.4 L140 53.0 L144 48.0 L148 42.7 L152 37.3 L156 32.0 L160 27.0 L164 22.6 L168 19.0 L172 16.2 L176 14.6 L180 14.0 L184 14.6 L188 16.2 L192 19.0 L196 22.6 L200 27.0 L204 32.0 L208 37.3 L212 42.7 L216 48.0 L220 53.0 L224 57.4 L228 61.0 L232 63.8 L236 65.4 L240 66.0"/><path class="s-green" d="M0 14.0 L4 14.6 L8 16.2 L12 19.0 L16 22.6 L20 27.0 L24 32.0 L28 37.3 L32 42.7 L36 48.0 L40 53.0 L44 57.4 L48 61.0 L52 63.8 L56 65.4 L60 66.0 L64 65.4 L68 63.8 L72 61.0 L76 57.4 L80 53.0 L84 48.0 L88 42.7 L92 37.3 L96 32.0 L100 27.0 L104 22.6 L108 19.0 L112 16.2 L116 14.6 L120 14.0 L124 14.6 L128 16.2 L132 19.0 L136 22.6 L140 27.0 L144 32.0 L148 37.3 L152 42.7 L156 48.0 L160 53.0 L164 57.4 L168 61.0 L172 63.8 L176 65.4 L180 66.0 L184 65.4 L188 63.8 L192 61.0 L196 57.4 L200 53.0 L204 48.0 L208 42.7 L212 37.3 L216 32.0 L220 27.0 L224 22.6 L228 19.0 L232 16.2 L236 14.6 L240 14.0"/></svg>
+    </div>
+    <ul class="news-list">
+      <li class="news-item"><time datetime="2026-11-02">Nov 2, 2026</time><a class="news-link" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea031048001ex99-1.htm" target="_blank" rel="noopener">NeuroSense to Strengthen PrimeC Canadian ALS Submission With New NfL Data</a></li>
+      <li class="news-item"><time datetime="2026-10-29">Oct 29, 2026</time><a class="news-link" href="https://neurosense.investorroom.com/2026-10-29-NeuroSense-to-Present-Integrated-Clinical-and-Biomarker-Evidence-Shaping-PrimeCs-Phase-3-Development-at-NEALS-2026" target="_blank" rel="noopener">NeuroSense to Present Integrated Clinical and Biomarker Evidence Shaping PrimeC's Phase 3 Development at NEALS 2026</a></li>
+      <li class="news-item"><time datetime="2026-10-26">Oct 26, 2026</time><a class="news-link" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026112379/ea0309668-6k_neurosense.htm" target="_blank" rel="noopener">Strategic collaboration to advance a revenue-generating supply of PrimeC in the U.S. (Form 6-K)</a></li>
+      <li class="news-item"><time datetime="2026-10-19">Oct 19, 2026</time><a class="news-link" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026110516/ea030898801ex99-1.htm" target="_blank" rel="noopener">NeuroSense Files U.S. Patent Application for Traumatic Brain Injury</a></li>
+      <li class="news-item"><time datetime="2026-09-25">Sep 25, 2026</time><a class="news-link" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea030656401ex99-1.htm" target="_blank" rel="noopener">NeuroSense Provides Business Update and Progress for the First Half of 2026</a></li>
+      <li class="news-item"><time datetime="2026-08-06">Aug 6, 2026</time><a class="news-link" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026086007/ea030091501ex99-1.htm" target="_blank" rel="noopener">NeuroSense Completes PrimeC Pre-NDS Process and Advances Toward December 2026 Filing with Health Canada</a></li>
+      <li class="news-item"><time datetime="2026-06-29">Jun 29, 2026</time><a class="news-link" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">NeuroSense Achieves Primary Endpoint in Phase 2b ALS Study with Statistically Significant Reduction of TDP-43, the Defining Pathological Hallmark of ALS</a></li>
+      <li class="news-item"><time datetime="2026-06-25">Jun 25, 2026</time><a class="news-link" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026071799/ea029590901ex99-1.htm" target="_blank" rel="noopener">NeuroSense Reports Positive Biomarker Findings from Phase 2 RoAD Proof-of-Concept Study of PrimeC in Alzheimer's Disease</a></li>
+      <li class="news-item"><time datetime="2026-03-16">Mar 16, 2026</time><a class="news-link" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">JAMA Neurology Publishes Results from PARADIGM Phase 2b Trial of PrimeC in ALS</a></li>
+      <li class="news-item"><time datetime="2026-02-18">Feb 18, 2026</time><a class="news-link" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026017698/ea027749501ex99-1_neuro.htm" target="_blank" rel="noopener">NeuroSense Announces Statistically Significant 65% Reduction in Risk of Death and Greater than 14-Month Median Survival Benefit with PrimeC in ALS</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="investors" class="split inv sec-white" aria-labelledby="inv-h">
+  <div class="half field">
+    <div class="half-in">
+      <p class="secno"><span>&rarr;</span> Investor information</p>
+      <h2 id="inv-h">Go deeper with the company's own materials</h2>
+      <p>The July 2026 corporate presentation walks through PARADIGM, the mechanism and the Phase 3 design, slide by slide.</p>
+      <a class="btn btn-deep" href="https://neurosense.investorroom.com/image/NeuroSense_Corporate_Deck_July_2026.pdf?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=investors" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">-&gt;</span></a>
+      <svg class="braid-mini on-field" viewBox="0 0 240 80" aria-hidden="true" focusable="false"><path class="motif-dash" d="M0 66.0 L4 65.4 L8 63.8 L12 61.0 L16 57.4 L20 53.0 L24 48.0 L28 42.7 L32 37.3 L36 32.0 L40 27.0 L44 22.6 L48 19.0 L52 16.2 L56 14.6 L60 14.0 L64 14.6 L68 16.2 L72 19.0 L76 22.6 L80 27.0 L84 32.0 L88 37.3 L92 42.7 L96 48.0 L100 53.0 L104 57.4 L108 61.0 L112 63.8 L116 65.4 L120 66.0 L124 65.4 L128 63.8 L132 61.0 L136 57.4 L140 53.0 L144 48.0 L148 42.7 L152 37.3 L156 32.0 L160 27.0 L164 22.6 L168 19.0 L172 16.2 L176 14.6 L180 14.0 L184 14.6 L188 16.2 L192 19.0 L196 22.6 L200 27.0 L204 32.0 L208 37.3 L212 42.7 L216 48.0 L220 53.0 L224 57.4 L228 61.0 L232 63.8 L236 65.4 L240 66.0"/><path class="motif-dash" d="M0 14.0 L4 14.6 L8 16.2 L12 19.0 L16 22.6 L20 27.0 L24 32.0 L28 37.3 L32 42.7 L36 48.0 L40 53.0 L44 57.4 L48 61.0 L52 63.8 L56 65.4 L60 66.0 L64 65.4 L68 63.8 L72 61.0 L76 57.4 L80 53.0 L84 48.0 L88 42.7 L92 37.3 L96 32.0 L100 27.0 L104 22.6 L108 19.0 L112 16.2 L116 14.6 L120 14.0 L124 14.6 L128 16.2 L132 19.0 L136 22.6 L140 27.0 L144 32.0 L148 37.3 L152 42.7 L156 48.0 L160 53.0 L164 57.4 L168 61.0 L172 63.8 L176 65.4 L180 66.0 L184 65.4 L188 63.8 L192 61.0 L196 57.4 L200 53.0 L204 48.0 L208 42.7 L212 37.3 L216 32.0 L220 27.0 L224 22.6 L228 19.0 L232 16.2 L236 14.6 L240 14.0"/></svg>
+    </div>
+  </div>
+  <div class="half"><div class="half-in">
+    <ul class="actions">
+      <li><a href="https://neurosense.investorroom.com/sec-filings?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=results" target="_blank" rel="noopener"><b>Explore Financial Results</b><span>Annual 20-F and semi-annual 6-K reports on the company's filings page</span></a></li>
+      <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001875091&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener"><b>SEC filings on EDGAR</b><span>Every NeuroSense filing, CIK 0001875091</span></a></li>
+      <li><a href="https://neurosense.investorroom.com/investor-alerts?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=alerts" target="_blank" rel="noopener"><b>Sign up for investor alerts</b><span>The company's official email alerts service</span></a></li>
+      <li><a href="mailto:info@neurosense-tx.com"><b>Contact NeuroSense</b><span>info@neurosense-tx.com</span></a></li>
+    </ul>
+    <p class="hq"><b>Principal executive offices</b> Ra'anana, Israel. Releases are datelined Cambridge, Massachusetts.</p>
+  </div></div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+<div class="foot-top">
+  <img class="foot-logo" src="img/logo-white.png" width="205" height="52" alt="NeuroSense">
+  <p class="footer-links"><a href="https://neurosense.investorroom.com/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=footer" target="_blank" rel="noopener">Official investor relations</a><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001875091&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings on EDGAR, CIK 0001875091</a><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/ea0283072-20f_neurosense.htm" target="_blank" rel="noopener">Form 20-F for 2025</a><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm" target="_blank" rel="noopener">Interim 6-K, H1 2026</a></p>
+</div>
+<p class="fls">NeuroSense files as a foreign private issuer: its annual report is the Form 20-F and its interim reports and press releases are furnished on Form 6-K, so where the notice below refers to a 10-K or 10-Q, read the 20-F and the 6-Ks. Clinical results, regulatory milestones and patents are from the company's releases as furnished on Form 6-K, each linked and dated where used; mechanism, trial-design and advisory-board details are from the corporate presentation of July 2026; financial figures are labelled by period and link to the filing. Photographs, renderings and the logo are the company's own, from neurosense-tx.com and its investor site; the braid, figures and charts are drawn for this page from the cited facts and are not data plots unless labelled. Nothing here is investment advice.</p>
+    <p class="fls"><b>About this page:</b> This is an independent design concept and is not the official NeuroSense investor relations website. It is not affiliated with, endorsed by, or maintained by NeuroSense Therapeutics Ltd. Figures were assembled from public materials at a point in time and may be outdated; verify every figure against the company's official SEC filings. For official information, visit <a href="https://neurosense.investorroom.com/">neurosense.investorroom.com</a>.</p>
+    <p class="fls"><b>Forward-Looking Statements:</b> This website contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the company's ability to continue as a going concern and to raise additional capital, its ability to maintain its Nasdaq listing, the timing and outcome of the planned Health Canada New Drug Submission and of the PARAGON Phase 3 trial and any revised pivotal design, the availability of PrimeC through U.S. pre-approval access pathways and any resulting revenue, the results of clinical trials and biomarker analyses, the scope and duration of its patent protection, and political, economic and military conditions in Israel. These statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to differ materially from those expressed or implied. We undertake no obligation to update any forward-looking statements except as required by law. See the company's SEC filings, including its most recent 10-K and 10-Q, for a full discussion of risk factors.</p>
+    <p class="market-note">Market data, where shown, is delayed at least 15 minutes and provided for this concept only. Real-time quotes and official figures are available through the company's investor relations site and SEC filings. This page shows no share quote. NeuroSense is a foreign private issuer: annual figures are from its Form 20-F for 2025 and interim figures from its Form 6-K for the six months ended June 30, 2026, the latest reports filed when this page was built.</p>
+  </div>
+</footer>
+
+<script>
+/* mediaconsole motion: inlined by scaffold.mjs at the end of body, identical on every page; never edit it.
+   Sets html.js, runs the ONE reveal observer (fires the mc:reveal hook), scroll-spy, hamburger aria, and the
+   #hero-motif .paused toggle (off-screen, hidden tab, [data-motif-toggle]). Null-guarded: a failure reveals everything. */
+(function(){
+  var d=document,root=d.documentElement;
+  root.classList.add('js');
+  var reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var hasIO='IntersectionObserver' in window;
+  function fire(el,name,detail){
+    var ev;
+    try{ev=new CustomEvent(name,{bubbles:true,detail:detail})}
+    catch(x){ev=d.createEvent('CustomEvent');ev.initCustomEvent(name,true,false,detail)}
+    el.dispatchEvent(ev);
+  }
+  /* mc:reveal fires ONCE per .reveal element, bubbling, as .in lands; detail.reduced is true under reduced motion.
+     Components hook here (counters.js) instead of adding a second observer. */
+  function show(el){
+    if(el.classList.contains('in'))return;
+    el.classList.add('in');
+    fire(el,'mc:reveal',{reduced:reduce});
+  }
+  try{
+    var els=[].slice.call(d.querySelectorAll('.reveal'));
+    if(reduce||!hasIO){els.forEach(show)}
+    else{
+      var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);show(e.target)}})},{threshold:.12});
+      els.forEach(function(el){io.observe(el)});
+    }
+  }catch(err){root.classList.remove('js');[].forEach.call(d.querySelectorAll('.reveal'),function(el){el.classList.add('in')})}
+  try{
+    var burger=d.querySelector('.nav-burger'),links=d.getElementById('nav-links'),nav=d.querySelector('.site-nav');
+    if(burger&&links){
+      var setOpen=function(o){links.classList.toggle('open',o);burger.setAttribute('aria-expanded',o?'true':'false')};
+      burger.addEventListener('click',function(){setOpen(!links.classList.contains('open'))});
+      links.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setOpen(false)});
+      d.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&links.classList.contains('open')){setOpen(false);burger.focus()}});
+    }
+    if(nav){var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>8)};window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
+  }catch(err){}
+  try{
+    var na=[].slice.call(d.querySelectorAll('.nav-links a[href^="#"]:not(.btn)'));
+    if(na.length&&hasIO){
+      var so=new IntersectionObserver(function(en){en.forEach(function(e){
+        if(!e.isIntersecting)return;var id='#'+e.target.id;
+        na.forEach(function(a){var on=a.getAttribute('href')===id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+      })},{rootMargin:'-40% 0px -55% 0px'});
+      na.forEach(function(a){var t=d.getElementById(a.getAttribute('href').slice(1));if(t)so.observe(t)});
+    }
+  }catch(err){}
+  /* hero motif pause: toggles .paused on #hero-motif (off-screen, hidden tab, or the user's [data-motif-toggle]).
+     The class is the whole contract: substrate CSS pauses every CSS animation inside it; JS motifs watch it (wave.js). */
+  try{
+    var motif=d.getElementById('hero-motif');
+    if(motif&&!reduce){
+      var hero=d.getElementById('hero')||motif,hv=true,user=false,tg=[].slice.call(d.querySelectorAll('[data-motif-toggle]'));
+      var sm=function(){var p=user||!hv||d.hidden;motif.classList.toggle('paused',p)};
+      if(hasIO)new IntersectionObserver(function(en){en.forEach(function(e){hv=e.isIntersecting});sm()},{threshold:0}).observe(hero);
+      d.addEventListener('visibilitychange',sm);
+      tg.forEach(function(b){
+        b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){user=!user;tg.forEach(function(t){t.setAttribute('aria-pressed',user?'true':'false')});sm()});
+      });
+    }
+  }catch(err){}
+})();
+</script>
+</body>
+</html>

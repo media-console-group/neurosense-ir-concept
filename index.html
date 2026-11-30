@@ -162,13 +162,17 @@ footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 2
    two-ribbon mark: blue (H 248) carries structure, links and the hero field; green (H 155) marks results.
    Every band has a mass side: a split photo, a navy or green field, or a full-bleed company duotone plate. */
 :root{
-  --edge: max(22px, calc(50vw - 570px));          /* aligns a half's text to the 1140 wrap */
+  --wrap: 1520px;                                 /* fluid: grows to 1520, gutter scales with the screen */
+  --gut: clamp(22px, 5vw, 96px);
+  --wrap-w: min(var(--wrap), 100vw - 2 * var(--gut));
+  --edge: calc((100vw - var(--wrap-w)) / 2);      /* aligns a half's text to the wrap edge */
   --on-deep: oklch(0.985 0.006 247.8);
   --on-deep-mid: oklch(0.84 0.030 247.8);
   --deep-card: oklch(0.29 0.070 247.8);
   --g-ink: var(--accent-2-ink);
 }
 body{font-size:17px;line-height:1.62}
+.wrap{width:min(var(--wrap),100% - 2 * var(--gut))}
 h1,h2,h3{font-weight:500;letter-spacing:-.015em}
 h1{font-size:clamp(2.5rem,4.9vw,4.25rem);line-height:1}
 h1 em{font-style:italic;font-weight:400;color:var(--accent-ink)}
@@ -200,7 +204,7 @@ figcaption b{font-weight:400;color:var(--accent-ink)}
 .sec-dark figcaption{color:var(--on-deep-mid)} .sec-dark figcaption a{color:var(--accent-lt)}
 .head-split{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,56px)}
 .head-split .lead{max-width:56ch}
-#mechanism .head-split{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)}
+@media (min-width:901px){#mechanism .head-split{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)}}
 #mechanism .head-split .lead{max-width:62ch}
 .mono-i{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;flex:none;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;background:var(--tint);color:var(--accent-ink);border:1px solid var(--tint-2)}
 .mono-i.big{width:96px;height:96px;font-size:1.3rem;background:var(--accent-ink);color:#fff;border:0}
@@ -215,7 +219,7 @@ figcaption b{font-weight:400;color:var(--accent-ink)}
 /* ---------- hero: paper text half | navy braid field ---------- */
 .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);padding:0!important;min-height:min(88vh,800px)}
 .hero-text{display:flex;align-items:center;padding:clamp(52px,7vw,96px) clamp(28px,4vw,56px) clamp(44px,5vw,72px) var(--edge)}
-.hero-in{max-width:640px}
+.hero-in{max-width:720px}
 .hero h1{margin-bottom:20px}
 .hero .lead{max-width:54ch}
 .proof{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(28px,4vw,40px);border-top:2px solid var(--ink)}
@@ -364,7 +368,7 @@ figcaption b{font-weight:400;color:var(--accent-ink)}
 .figs dd{font-size:.88rem;line-height:1.45;color:var(--text);margin-top:4px}
 
 /* ---------- 06 validation (dark) ---------- */
-.val-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,64px);align-items:start}
+.val-grid{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,.58fr);gap:clamp(28px,3.4vw,52px);align-items:start}
 .val-main h2{margin-bottom:28px}
 .jama{background:var(--deep-card);border:1px solid oklch(1 0 0 / .12);border-top:4px solid var(--accent-2);border-radius:0 0 10px 10px;padding:24px 26px}
 .j-k{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-lt);margin-bottom:8px}
@@ -612,12 +616,12 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
     <div class="hero-in">
       <p class="eyebrow">Late-stage clinical biotechnology <span class="sep">/</span> Nasdaq: NRSN</p>
       <h1 id="hero-h">PrimeC: a <em>Phase 3-ready</em> combination therapy for ALS</h1>
-      <p class="lead">In 2026, PrimeC became the first investigational treatment reported to significantly reduce TDP-43, the central pathological hallmark of ALS, in a randomized, placebo-controlled trial. The Phase 2b PARADIGM results are published in <i>JAMA Neurology</i>.</p>
+      <p class="lead">In 2026, NeuroSense reported that PrimeC significantly reduced TDP-43, the central pathological hallmark of ALS, in a randomized, placebo-controlled trial, which the company describes as a first. Earlier PARADIGM clinical and biomarker results were published in <i>JAMA Neurology</i> in March 2026.</p>
       <ul class="proof" aria-label="PARADIGM Phase 2b highlights">
         <li><b>p=0.0421</b><span>TDP-43 primary endpoint met at Day 180</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 29, 2026</a></li>
         <li><b>14.9 mo</b><span>median survival benefit, HR 0.35</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026080203/ea029884101ex99-1.htm" target="_blank" rel="noopener">6-K, Jul 22, 2026</a></li>
         <li><b>32.8%</b><span>slower ALSFRS-R decline at 18 months, p=0.007</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 29, 2026</a></li>
-        <li><b>2042</b><span>composition patents in five countries</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026067577/ea029427501ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 11, 2026</a></li>
+        <li><b>2042</b><span>composition patents in five countries</span><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea030656401ex99-1.htm" target="_blank" rel="noopener">6-K, Sep 25, 2026</a></li>
       </ul>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://neurosense.investorroom.com/image/NeuroSense_Corporate_Deck_July_2026.pdf?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=hero" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">-&gt;</span></a>
@@ -688,7 +692,7 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
         <p class="secno"><span>02</span> How PrimeC works</p>
         <h2 id="mech-h">Four pathways, one synchronized tablet</h2>
       </div>
-      <p class="lead">ALS is driven by several processes at once. PrimeC's extended-release formulation synchronizes the pharmacokinetic profiles of its two components so they act together, a key differentiator versus simple co-administration. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026040185/ea028516901ex99-1.htm" target="_blank" rel="noopener">6-K, Apr 6, 2026</a></p>
+      <p class="lead">ALS is driven by several processes at once. PrimeC's extended-release formulation synchronizes the pharmacokinetic profiles of its two components to deliver both in a coordinated manner, a key differentiator versus simple co-administration. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026040185/ea028516901ex99-1.htm" target="_blank" rel="noopener">6-K, Apr 6, 2026</a></p>
     </div>
     <figure class="mech">
       <svg class="braid-div" viewBox="0 0 1140 80" aria-hidden="true" focusable="false">
@@ -716,9 +720,9 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
     <div class="head-split">
       <div>
         <p class="secno"><span>03</span> The evidence</p>
-        <h2 id="ev-h">PARADIGM Phase 2b: endpoint met, survival extended, published</h2>
+        <h2 id="ev-h">PARADIGM Phase 2b: endpoint met, survival extended, results peer-reviewed</h2>
       </div>
-      <p class="lead">A randomized, double-blind, placebo-controlled trial in 68 people living with ALS, followed by an open-label extension. Results were published in <i>JAMA Neurology</i> on March 16, 2026. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 16, 2026</a></p>
+      <p class="lead">A randomized, double-blind, placebo-controlled trial in 68 people living with ALS, followed by an open-label extension. Publication in <i>JAMA Neurology</i> was announced on March 16, 2026. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 16, 2026</a></p>
     </div>
 
     <div class="ev-grid">
@@ -754,7 +758,7 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
     </div>
 
     <ul class="results">
-      <li class="reveal lead-result" style="--d:.04s"><b>p=0.0421</b><h3>Primary endpoint met</h3><p>Statistically significant reduction in TDP-43 against placebo at Day 180, sustained and deepened to Day 540 (p&lt;0.001). The first randomized, double-blind, placebo-controlled trial to show a treatment-associated reduction of TDP-43 in people living with ALS.</p><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 29, 2026</a></li>
+      <li class="reveal lead-result" style="--d:.04s"><b>p=0.0421</b><h3>Primary endpoint met</h3><p>Statistically significant reduction in TDP-43 against placebo at Day 180; at Day 540, continuously treated participants remained lower than those who started on placebo (p&lt;0.001). The company describes it as the first randomized, double-blind, placebo-controlled trial to show a treatment-associated reduction of TDP-43 in people living with ALS.</p><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 29, 2026</a></li>
       <li class="reveal" style="--d:.12s"><b>36.5% / 32.8%</b><h3>Slower functional decline</h3><p>Slowing of ALSFRS-R decline at 12 months (p=0.008) and 18 months (p=0.007) for participants on PrimeC throughout, against those who started on placebo.</p><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea029623201ex99-1.htm" target="_blank" rel="noopener">6-K, Jun 29, 2026</a></li>
       <li class="reveal" style="--d:.20s"><b>64%</b><h3>Fewer ALS complications</h3><p>Relative reduction in risk of ALS-related complications, including respiratory failure, hospitalization or death, with early initiation of PrimeC (p=0.02).</p><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 16, 2026</a></li>
       <li class="reveal" style="--d:.28s"><b>18 months</b><h3>Safety comparable to placebo</h3><p>Most treatment-related adverse events were mild to moderate and transient over 18 months of treatment.</p><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 16, 2026</a></li>
@@ -773,15 +777,15 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
         <p class="secno"><span>04</span> Path to patients</p>
         <h2 id="path-h">Canada first, the U.S. in parallel</h2>
       </div>
-      <p class="lead">"Canada is our nearest path to patients," in the CEO's words, with the FDA-cleared Phase 3 program advancing in parallel. Dates ahead are company targets. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea031048001ex99-1.htm" target="_blank" rel="noopener">6-K, Nov 2, 2026</a></p>
+      <p class="lead">"Canada is our nearest path to patients," in the CEO's words, with preparations for the FDA-cleared Phase 3 trial continuing in parallel. Dates ahead are company targets. <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea031048001ex99-1.htm" target="_blank" rel="noopener">6-K, Nov 2, 2026</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026108759/ea030843601ex99-1.htm" target="_blank" rel="noopener">6-K, Oct 13, 2026</a></p>
     </div>
 
     <ol class="rail-tl" aria-label="Milestones">
       <li class="done"><time>Nov 2025</time><p>FDA clears the PARAGON Phase 3 trial</p></li>
       <li class="done"><time>Jun 2026</time><p>PARADIGM TDP-43 primary endpoint met</p></li>
       <li class="done"><time>Aug 2026</time><p>Pre-NDS process with Health Canada completed</p></li>
-      <li class="done"><time>Oct 2026</time><p>U.S. supply collaboration signed</p></li>
-      <li><time>Q1 2027</time><p>Decision on non-dilutive grant for PARAGON expected</p></li>
+      <li class="done"><time>Oct 2026</time><p>U.S. supply agreement with an advisor signed</p></li>
+      <li><time>Q1 2027</time><p>Decision on non-dilutive grant for PARAGON expected, subject to grant review</p></li>
       <li><time>Mar 2027</time><p>Health Canada NDS filing targeted</p></li>
       <li><time>H1 2027</time><p>First PrimeC supply revenue targeted</p></li>
     </ol>
@@ -797,12 +801,12 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
         <p class="route-k">United States</p>
         <h3>PARAGON Phase 3, cleared by the FDA</h3>
         <p>As presented, PARAGON would randomize about 300 participants 2:1 for 48 weeks, with an adaptive design. The company is now working toward a capital-efficient path that includes a planned active-comparator study against edaravone and evaluation of a smaller, shorter pivotal design, and plans to discuss with the FDA whether existing data may support full or Accelerated Approval, subject to FDA alignment.</p>
-        <p class="srcs"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea030656401ex99-1.htm" target="_blank" rel="noopener">6-K, Sep 25, 2026</a></p>
+        <p class="srcs"><a class="src" href="https://neurosense.investorroom.com/image/NeuroSense_Corporate_Deck_July_2026.pdf" target="_blank" rel="noopener">Presentation, Jul 2026, slide 25</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea030656401ex99-1.htm" target="_blank" rel="noopener">6-K, Sep 25, 2026</a></p>
       </article>
       <article class="route reveal" style="--d:.20s">
         <p class="route-k">United States, access</p>
         <h3>Revenue-generating supply, targeted H1 2027</h3>
-        <p>An agreement with an advisor to supply PrimeC to eligible patients through a licensed clinical treatment center in a U.S. state, under a pathway that may permit access to certain investigational therapies before marketing approval. The agreement follows sustained demand from patients and physicians; first revenues are subject to legal, regulatory and operational requirements.</p>
+        <p>An agreement with an advisor to help advance a revenue-generating supply of PrimeC to eligible patients through a licensed clinical treatment center in a U.S. state, through a potential pathway that may permit access to certain investigational therapies before marketing approval. The agreement follows sustained demand from patients and physicians; first revenues are subject to legal, regulatory and operational requirements.</p>
         <p class="srcs"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026112379/ea0309668-6k_neurosense.htm" target="_blank" rel="noopener">6-K, Oct 26, 2026</a></p>
       </article>
     </div>
@@ -816,7 +820,7 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
         <div class="pipe-r" role="row"><span role="cell" class="cand"><b>StabiliC</b> Parkinson's</span><span role="cell" class="track"><i class="bar n" style="--to:1"></i><em>Preclinical</em></span></div>
       </div>
       <div class="pipe-foot">
-        <figcaption>Stages from the 20-F (Mar 31, 2026) and releases of Jun 25 and Nov 2, 2026. PrimeC is also covered for Alzheimer's use by a U.S. patent through 2043, and a U.S. application filed in October 2026 covers traumatic brain injury.</figcaption>
+        <figcaption>Stages from the 20-F (Mar 31, 2026) and releases of Jun 25, Sep 25, Oct 19 and Nov 2, 2026. PrimeC is also covered for Alzheimer's use by a U.S. patent through 2043, and a U.S. application announced in October 2026 covers traumatic brain injury.</figcaption>
         <div class="ad-ph"><img src="img/ad-strip.jpg" width="1920" height="295" loading="lazy" alt="An older couple outdoors, from the NeuroSense Alzheimer's page, blue duotone"><span>Alzheimer's program. Company image, neurosense-tx.com.</span></div>
       </div>
     </figure>
@@ -831,7 +835,7 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
   <div class="half"><div class="half-in">
     <p class="secno"><span>05</span> People living with ALS</p>
     <h2 id="pt-h">A fast disease with few options</h2>
-    <p>ALS destroys the motor neurons that control movement, speech and breathing. Riluzole and edaravone are the FDA-approved standard of care, providing modest disease management.</p>
+    <p>ALS destroys the motor neurons that control movement, speech and breathing. Riluzole and edaravone are the approved standard of care for the broad ALS population, providing modest disease management.</p>
     <dl class="figs">
       <div><dt>3 years</dt><dd>median survival in a rapidly progressing disease <span class="cite">ALS Association, via deck slide 5</span></dd></div>
       <div><dt>30,000+</dt><dd>people living with ALS in the U.S. and Canada, about 5,000 new U.S. cases a year <span class="cite">third-party estimate, via deck slide 5</span></dd></div>
@@ -850,7 +854,7 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
       <article class="jama">
         <p class="j-k">Publication</p>
         <h3><i>JAMA Neurology</i>, March 2026</h3>
-        <p>PARADIGM Phase 2b results, authored by an international group of ALS investigators including Merit Cudkowicz (Mass General Brigham and Harvard Medical School) and Jeremy Shefner (Barrow Neurological Institute), with investigators from Tel-Aviv Sourasky, Torino, IRCCS Maugeri, London Health Sciences and UMC Utrecht. Mass General Brigham and Barrow issued a joint announcement on publication day.</p>
+        <p>PARADIGM Phase 2b results, authored by an international group of ALS investigators including Merit Cudkowicz (Mass General Brigham and Harvard Medical School) and Jeremy Shefner (Barrow Neurological Institute), with investigators from Tel-Aviv Sourasky, Torino, IRCCS Maugeri, London Health Sciences and UMC Utrecht. Mass General Brigham and Barrow issued a joint announcement the same day.</p>
         <a class="src" href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026028156/ea028179901ex99-1.htm" target="_blank" rel="noopener">6-K, Mar 16, 2026</a>
       </article>
       <ul class="badges">
@@ -867,7 +871,7 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
           <li><span>Japan</span><i style="--w:100%"></i><em>2042</em></li>
           <li><span>South Korea</span><i style="--w:100%"></i><em>2042</em></li>
         </ol>
-        <figcaption>U.S. 12,097,185; Australia 2022370513; Brazil BR 112024007727-6; Japan 7857044; Korea 10-2969898. 6-Ks of Apr 6, Jun 9 and Jun 11, 2026.</figcaption>
+        <figcaption>U.S. 12,097,185; Australia 2022370513; Brazil BR 112024007727-6; Japan 7857044; Korea 10-2969898. 6-Ks of Apr 6, Jun 9, Jun 11 and Sep 25, 2026; Form 20-F for 2025.</figcaption>
       </figure>
     </div>
     <aside class="val-side">
@@ -931,7 +935,7 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
         <thead><tr><th scope="col">Period</th><th scope="col" class="num">Net loss</th><th scope="col" class="num">Cash and equivalents, period end</th><th scope="col">Source</th></tr></thead>
         <tbody>
           <tr><th scope="row">Six months to Jun 30, 2026</th><td class="num">$3.6M</td><td class="num">$0.23M</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm" target="_blank" rel="noopener">6-K</a></td></tr>
-          <tr><th scope="row">Six months to Jun 30, 2025</th><td class="num">$4.7M</td><td class="num">n/a</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm" target="_blank" rel="noopener">6-K</a></td></tr>
+          <tr><th scope="row">Six months to Jun 30, 2025</th><td class="num">$4.7M</td><td class="num">$0.67M</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm" target="_blank" rel="noopener">6-K</a></td></tr>
           <tr><th scope="row">Year to Dec 31, 2025</th><td class="num">$11.1M</td><td class="num">$0.17M</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/0001213900-26-036970-index.htm" target="_blank" rel="noopener">20-F</a></td></tr>
           <tr><th scope="row">Year to Dec 31, 2024</th><td class="num">$10.2M</td><td class="num">$3.4M</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/0001213900-26-036970-index.htm" target="_blank" rel="noopener">20-F</a></td></tr>
           <tr><th scope="row">Year to Dec 31, 2023</th><td class="num">$10.1M</td><td class="num">$2.6M</td><td><a href="https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/0001213900-26-036970-index.htm" target="_blank" rel="noopener">20-F</a></td></tr>
@@ -953,7 +957,7 @@ table.fin td a{color:var(--accent-ink);text-decoration:underline;text-underline-
     <div class="news-side">
       <p class="secno"><span>08</span> News</p>
       <h2 id="news-h">Recent releases</h2>
-      <p>Releases as furnished to the SEC on Form 6-K, newest first. The full archive is on the company's investor site.</p>
+      <p>Releases, newest first; all but the Oct 29 release were furnished on Form 6-K. The full archive is on the company's investor site.</p>
       <a class="btn btn-ghost" href="https://neurosense.investorroom.com/news?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=neurosense-ir-2026-11&amp;utm_content=news" target="_blank" rel="noopener">All news releases <span class="arw" aria-hidden="true">-&gt;</span></a>
       <figure class="news-ph"><img src="img/news-strip.jpg" width="1920" height="295" loading="lazy" alt="Rendering of a neuron and its dendrites, blue duotone"><figcaption>Neuron rendering. Company image, neurosense-tx.com news page.</figcaption></figure>
       <svg class="braid-mini" viewBox="0 0 240 80" aria-hidden="true" focusable="false"><path class="s-blue" d="M0 66.0 L4 65.4 L8 63.8 L12 61.0 L16 57.4 L20 53.0 L24 48.0 L28 42.7 L32 37.3 L36 32.0 L40 27.0 L44 22.6 L48 19.0 L52 16.2 L56 14.6 L60 14.0 L64 14.6 L68 16.2 L72 19.0 L76 22.6 L80 27.0 L84 32.0 L88 37.3 L92 42.7 L96 48.0 L100 53.0 L104 57.4 L108 61.0 L112 63.8 L116 65.4 L120 66.0 L124 65.4 L128 63.8 L132 61.0 L136 57.4 L140 53.0 L144 48.0 L148 42.7 L152 37.3 L156 32.0 L160 27.0 L164 22.6 L168 19.0 L172 16.2 L176 14.6 L180 14.0 L184 14.6 L188 16.2 L192 19.0 L196 22.6 L200 27.0 L204 32.0 L208 37.3 L212 42.7 L216 48.0 L220 53.0 L224 57.4 L228 61.0 L232 63.8 L236 65.4 L240 66.0"/><path class="s-green" d="M0 14.0 L4 14.6 L8 16.2 L12 19.0 L16 22.6 L20 27.0 L24 32.0 L28 37.3 L32 42.7 L36 48.0 L40 53.0 L44 57.4 L48 61.0 L52 63.8 L56 65.4 L60 66.0 L64 65.4 L68 63.8 L72 61.0 L76 57.4 L80 53.0 L84 48.0 L88 42.7 L92 37.3 L96 32.0 L100 27.0 L104 22.6 L108 19.0 L112 16.2 L116 14.6 L120 14.0 L124 14.6 L128 16.2 L132 19.0 L136 22.6 L140 27.0 L144 32.0 L148 37.3 L152 42.7 L156 48.0 L160 53.0 L164 57.4 L168 61.0 L172 63.8 L176 65.4 L180 66.0 L184 65.4 L188 63.8 L192 61.0 L196 57.4 L200 53.0 L204 48.0 L208 42.7 L212 37.3 L216 32.0 L220 27.0 L224 22.6 L228 19.0 L232 16.2 L236 14.6 L240 14.0"/></svg>
